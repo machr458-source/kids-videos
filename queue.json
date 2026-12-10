@@ -14,7 +14,51 @@
       "status": "ready",
       "title": "Count to 10 with Animals for Toddlers | Learn Numbers 1 to 10",
       "description": "Let's count from 1 to 10 with cute animal friends! 🐳🐻🐷🐙🐸🦆🐟🦀🐱🐰\n\nA gentle counting video for babies and toddlers (ages 1–3). Each number appears big and clear, then the animals pop in one by one while we count together:\n1 whale, 2 bears, 3 pigs, 4 octopuses, 5 frogs, 6 ducks, 7 fish, 8 crabs, 9 cats, 10 bunnies.\n\nSlow pace, simple words and soft music — great for first numbers and early learning.",
-      "tags": ["count to 10", "counting for toddlers", "numbers 1 to 10", "learn numbers", "counting with animals", "toddler learning", "baby learning video", "preschool", "educational video for kids"]
+      "tags": [
+        "count to 10",
+        "counting for toddlers",
+        "numbers 1 to 10",
+        "learn numbers",
+        "counting with animals",
+        "toddler learning",
+        "baby learning video",
+        "preschool",
+        "educational video for kids"
+      ]
+    },
+    {
+      "file": "videos/shapes-for-little-ones.mp4",
+      "status": "ready",
+      "title": "Learn Shapes for Toddlers | Circle, Square, Triangle, Star & More",
+      "description": "Let's learn shapes together! 🔴🟦🔺⭐💗\n\nA gentle shapes video for babies and toddlers (ages 1–3). Each shape is traced, comes to life with a happy face, and then we find it in everyday things:\nCircle – a ball\nSquare – a present\nTriangle – a slice of pizza\nStar – a starfish\nHeart – a balloon\nRectangle – a door\nOval – an egg\nDiamond – a kite\n\nAfter each shape your child gets a moment to say it out loud. Slow pace, simple words and soft music.",
+      "tags": [
+        "shapes for toddlers",
+        "learn shapes",
+        "shapes for kids",
+        "circle square triangle",
+        "toddler learning",
+        "baby learning video",
+        "first words",
+        "preschool",
+        "educational video for kids"
+      ]
+    },
+    {
+      "file": "videos/animal-sounds-on-the-farm.mp4",
+      "status": "ready",
+      "title": "Animal Sounds for Toddlers | Farm Animals: Cow, Dog, Sheep & More",
+      "description": "What do the animals say? Let's find out! 🐮🐶🐑🐱🦆🐷🐸🐓\n\nA gentle farm animal sounds video for babies and toddlers (ages 1–3). We meet each animal, guess its sound, and then say it together:\nCow – moo!\nDog – woof!\nSheep – baa!\nCat – meow!\nDuck – quack!\nPig – oink!\nFrog – ribbit!\nRooster – cock-a-doodle-doo!\n\nSlow pace, simple words and soft music — perfect for first words and animal sounds.",
+      "tags": [
+        "animal sounds",
+        "farm animals for kids",
+        "animal sounds for toddlers",
+        "what does the cow say",
+        "toddler learning",
+        "baby learning video",
+        "first words",
+        "preschool",
+        "educational video for kids"
+      ]
     }
   ]
 }
