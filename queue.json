@@ -1,5 +1,5 @@
 {
-  "note": "Release queue for the kids YouTube channel. The daily task uploads the first entry with status 'ready', then marks it 'published'.",
+  "note": "Release queue for the kids YouTube channel. The daily task uploads the first entry with status 'ready', then marks it 'published'. After uploading, add the video to each playlist in its 'playlists' list using the ids in the top-level 'playlists' map (skip ones that are null).",
   "youtube_account": "177641",
   "videos": [
     {
@@ -7,7 +7,10 @@
       "status": "published",
       "youtube_id": "zk_sEAQdtOM",
       "published": "2026-12-10",
-      "title": "Learn Colors with Animals for Toddlers | Red, Blue, Yellow & More"
+      "title": "Learn Colors with Animals for Toddlers | Red, Blue, Yellow & More",
+      "playlists": [
+        "Colors"
+      ]
     },
     {
       "file": "videos/count-to-10-with-animals.mp4",
@@ -24,6 +27,9 @@
         "baby learning video",
         "preschool",
         "educational video for kids"
+      ],
+      "playlists": [
+        "Numbers"
       ]
     },
     {
@@ -41,6 +47,9 @@
         "first words",
         "preschool",
         "educational video for kids"
+      ],
+      "playlists": [
+        "Colors"
       ]
     },
     {
@@ -58,6 +67,9 @@
         "first words",
         "preschool",
         "educational video for kids"
+      ],
+      "playlists": [
+        "Animals"
       ]
     },
     {
@@ -75,6 +87,9 @@
         "baby learning video",
         "first words",
         "educational video for kids"
+      ],
+      "playlists": [
+        "Animals"
       ]
     },
     {
@@ -92,6 +107,9 @@
         "baby learning video",
         "first words",
         "educational video for kids"
+      ],
+      "playlists": [
+        "Colors"
       ]
     },
     {
@@ -109,6 +127,9 @@
         "toddler learning",
         "baby learning video",
         "educational video for kids"
+      ],
+      "playlists": [
+        "Numbers"
       ]
     },
     {
@@ -126,6 +147,9 @@
         "baby learning video",
         "first words",
         "educational video for kids"
+      ],
+      "playlists": [
+        "Animals"
       ]
     },
     {
@@ -143,6 +167,9 @@
         "baby learning video",
         "preschool games",
         "educational video for kids"
+      ],
+      "playlists": [
+        "Colors"
       ]
     },
     {
@@ -160,6 +187,9 @@
         "toddler bedtime routine",
         "baby sleep video",
         "educational video for kids"
+      ],
+      "playlists": [
+        "Animals"
       ]
     },
     {
@@ -177,6 +207,9 @@
         "baby learning video",
         "first words",
         "educational video for kids"
+      ],
+      "playlists": [
+        "Animals"
       ]
     },
     {
@@ -194,6 +227,9 @@
         "toddler learning",
         "baby learning video",
         "educational video for kids"
+      ],
+      "playlists": [
+        "ABC"
       ]
     },
     {
@@ -211,6 +247,9 @@
         "toddler learning",
         "baby learning video",
         "educational video for kids"
+      ],
+      "playlists": [
+        "Animals"
       ]
     },
     {
@@ -228,7 +267,16 @@
         "toddler learning",
         "baby learning video",
         "educational video for kids"
+      ],
+      "playlists": [
+        "ABC"
       ]
     }
-  ]
+  ],
+  "playlists": {
+    "Colors": null,
+    "Numbers": null,
+    "ABC": null,
+    "Animals": null
+  }
 }
