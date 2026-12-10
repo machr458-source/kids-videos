@@ -1,0 +1,20 @@
+{
+  "note": "Release queue for the kids YouTube channel. The daily task uploads the first entry with status 'ready', then marks it 'published'.",
+  "youtube_account": "177641",
+  "videos": [
+    {
+      "file": "videos/colors-with-animals.mp4",
+      "status": "published",
+      "youtube_id": "zk_sEAQdtOM",
+      "published": "2026-12-10",
+      "title": "Learn Colors with Animals for Toddlers | Red, Blue, Yellow & More"
+    },
+    {
+      "file": "videos/count-to-10-with-animals.mp4",
+      "status": "ready",
+      "title": "Count to 10 with Animals for Toddlers | Learn Numbers 1 to 10",
+      "description": "Let's count from 1 to 10 with cute animal friends! 🐳🐻🐷🐙🐸🦆🐟🦀🐱🐰\n\nA gentle counting video for babies and toddlers (ages 1–3). Each number appears big and clear, then the animals pop in one by one while we count together:\n1 whale, 2 bears, 3 pigs, 4 octopuses, 5 frogs, 6 ducks, 7 fish, 8 crabs, 9 cats, 10 bunnies.\n\nSlow pace, simple words and soft music — great for first numbers and early learning.",
+      "tags": ["count to 10", "counting for toddlers", "numbers 1 to 10", "learn numbers", "counting with animals", "toddler learning", "baby learning video", "preschool", "educational video for kids"]
+    }
+  ]
+}
