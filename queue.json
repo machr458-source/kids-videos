@@ -161,6 +161,74 @@
         "baby sleep video",
         "educational video for kids"
       ]
+    },
+    {
+      "file": "videos/wild-animals.mp4",
+      "status": "ready",
+      "title": "Wild Animals for Toddlers | Lion, Monkey, Elephant, Giraffe & More",
+      "description": "Let's go on a safari and meet the wild animals! 🦁🐵🐘🦒🦓🐯\n\nA gentle learning video for babies and toddlers (ages 1–3). We meet 6 friendly wild animals:\nLion – roar!\nMonkey – ooh ooh, ah ah!\nElephant – a long, long trunk\nGiraffe – a very long neck\nZebra – black and white stripes\nTiger – orange stripes\n\nAfter each animal your child gets a moment to say its name. Slow pace, simple words and soft music.",
+      "tags": [
+        "wild animals for kids",
+        "safari animals",
+        "jungle animals for toddlers",
+        "lion monkey elephant giraffe",
+        "animal names",
+        "toddler learning",
+        "baby learning video",
+        "first words",
+        "educational video for kids"
+      ]
+    },
+    {
+      "file": "videos/abc-a-to-m.mp4",
+      "status": "ready",
+      "title": "ABC for Toddlers | Learn Letters A to M with Animals and Words",
+      "description": "Let's learn the alphabet! A, B, C… 🔤\n\nA gentle ABC video for babies and toddlers (ages 1–3). Each letter appears big and clear, with a cute picture to remember it:\nA – apple, B – bear, C – cat, D – duck, E – elephant, F – fish, G – giraffe, H – heart, I – ice cream, J – jellyfish, K – kite, L – lion, M – monkey.\n\nWe say each letter together, and your child gets a moment to say it too. Part 2 (N to Z) is on our channel!",
+      "tags": [
+        "abc for toddlers",
+        "learn letters",
+        "alphabet for kids",
+        "abc phonics",
+        "letters a to m",
+        "a is for apple",
+        "toddler learning",
+        "baby learning video",
+        "educational video for kids"
+      ]
+    },
+    {
+      "file": "videos/vehicles.mp4",
+      "status": "ready",
+      "title": "Things That Go! Vehicles and Their Sounds for Toddlers | Car, Bus, Train",
+      "description": "Beep beep! Let's see what things go! 🚗🚌🚂🚒⛵✈️🚀\n\nA fun, gentle learning video for babies and toddlers (ages 1–3). We meet 7 friendly vehicles and the sounds they make:\nCar – beep, beep!\nBus – honk, honk!\nTrain – choo, choo!\nFire truck – nee-naw!\nBoat – toot, toot!\nAirplane – zoom!\nRocket – 3, 2, 1, blast off!\n\nAfter each vehicle your child gets a moment to say its name. Simple words and happy music.",
+      "tags": [
+        "vehicles for toddlers",
+        "things that go",
+        "vehicle sounds",
+        "cars for kids",
+        "train bus fire truck",
+        "transportation for kids",
+        "toddler learning",
+        "baby learning video",
+        "educational video for kids"
+      ]
+    },
+    {
+      "file": "videos/abc-n-to-z.mp4",
+      "status": "ready",
+      "title": "ABC for Toddlers Part 2 | Learn Letters N to Z with Animals and Words",
+      "description": "Let's finish the alphabet! N, O, P… all the way to Z! 🔤\n\nA gentle ABC video for babies and toddlers (ages 1–3). Each letter appears big and clear, with a cute picture to remember it:\nN – nest, O – octopus, P – pig, Q – queen's crown, R – rocket, S – sun, T – turtle, U – umbrella, V – van, W – whale, X – xylophone, Y – yo-yo, Z – zebra.\n\nWe say each letter together, and your child gets a moment to say it too. Watch Part 1 (A to M) on our channel!",
+      "tags": [
+        "abc for toddlers",
+        "learn letters",
+        "alphabet for kids",
+        "abc phonics",
+        "letters n to z",
+        "z is for zebra",
+        "toddler learning",
+        "baby learning video",
+        "educational video for kids"
+      ]
     }
   ]
 }
