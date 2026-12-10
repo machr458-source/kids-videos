@@ -9,7 +9,7 @@
       "published": "2026-12-10",
       "title": "Learn Colors with Animals for Toddlers | Red, Blue, Yellow & More",
       "playlists": [
-        "Colors"
+        "Colors & Shapes"
       ]
     },
     {
@@ -49,7 +49,7 @@
         "educational video for kids"
       ],
       "playlists": [
-        "Colors"
+        "Colors & Shapes"
       ]
     },
     {
@@ -109,7 +109,7 @@
         "educational video for kids"
       ],
       "playlists": [
-        "Colors"
+        "Colors & Shapes"
       ]
     },
     {
@@ -149,7 +149,7 @@
         "educational video for kids"
       ],
       "playlists": [
-        "Animals"
+        "Learn & Play"
       ]
     },
     {
@@ -169,7 +169,7 @@
         "educational video for kids"
       ],
       "playlists": [
-        "Colors"
+        "Colors & Shapes"
       ]
     },
     {
@@ -189,7 +189,7 @@
         "educational video for kids"
       ],
       "playlists": [
-        "Animals"
+        "Learn & Play"
       ]
     },
     {
@@ -249,7 +249,7 @@
         "educational video for kids"
       ],
       "playlists": [
-        "Animals"
+        "Learn & Play"
       ]
     },
     {
@@ -274,9 +274,10 @@
     }
   ],
   "playlists": {
-    "Colors": null,
+    "Colors & Shapes": null,
     "Numbers": null,
     "ABC": null,
-    "Animals": null
+    "Animals": null,
+    "Learn & Play": null
   }
 }
