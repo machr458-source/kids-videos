@@ -33,6 +33,26 @@
       ]
     },
     {
+      "file": "videos/twinkle-twinkle.mp4",
+      "status": "ready",
+      "playlists": [
+        "Songs & Rhymes"
+      ],
+      "title": "Twinkle Twinkle Little Star | Nursery Rhymes for Babies and Toddlers | Bubbly Ducks",
+      "description": "Sing along to Twinkle Twinkle Little Star! ⭐🌙\n\nA calm, gentle nursery rhyme for babies and toddlers (ages 1–3), with a smiling star, a starry night sky and sleepy animal friends. The words appear on screen so you can sing together.\n\nPerfect for bedtime and quiet time. Subscribe to Bubbly Ducks for more songs, colors, numbers and animals!",
+      "tags": [
+        "twinkle twinkle little star",
+        "nursery rhymes",
+        "nursery rhymes for babies",
+        "kids songs",
+        "bedtime songs",
+        "lullaby",
+        "sing along",
+        "toddler songs",
+        "bubbly ducks"
+      ]
+    },
+    {
       "file": "videos/shapes-for-little-ones.mp4",
       "status": "ready",
       "title": "Learn Shapes for Toddlers | Circle, Square, Triangle, Star & More",
@@ -73,6 +93,26 @@
       ]
     },
     {
+      "file": "videos/dancing-fruit-party.mp4",
+      "status": "ready",
+      "playlists": [
+        "Learn & Play"
+      ],
+      "title": "Dancing Fruit Party! Baby Sensory Video | Fun Animation with Upbeat Music",
+      "description": "Let's dance with the fruit! 🍎🍌🍊🍇🍉🍑🫐🥥\n\nA bright, high-contrast baby sensory video with smiling dancing fruit, colorful bubbles and happy upbeat music. No words — just fun shapes, colors and movement to watch and enjoy.\n\nFor babies and toddlers. Subscribe to Bubbly Ducks for more!",
+      "tags": [
+        "baby sensory",
+        "dancing fruit",
+        "sensory video for babies",
+        "high contrast baby video",
+        "fruit dance party",
+        "baby sensory video",
+        "toddler music",
+        "fun animation for babies",
+        "bubbly ducks"
+      ]
+    },
+    {
       "file": "videos/ocean-animals.mp4",
       "status": "ready",
       "title": "Ocean Animals for Toddlers | Fish, Crab, Whale, Turtle & More",
@@ -90,6 +130,26 @@
       ],
       "playlists": [
         "Animals"
+      ]
+    },
+    {
+      "file": "videos/old-macdonald.mp4",
+      "status": "ready",
+      "playlists": [
+        "Songs & Rhymes"
+      ],
+      "title": "Old MacDonald Had a Farm | Animal Sounds Song for Toddlers | Bubbly Ducks",
+      "description": "E-I-E-I-O! Let's sing Old MacDonald Had a Farm! 🐮🐷🦆🐑\n\nA happy nursery rhyme for babies and toddlers (ages 1–3). Meet the farm animals and sing their sounds together: the cow says moo, the pig says oink, the duck says quack and the sheep says baa! The words are on screen so the whole family can sing along.\n\nSubscribe to Bubbly Ducks for more songs and learning videos!",
+      "tags": [
+        "old macdonald had a farm",
+        "nursery rhymes",
+        "animal sounds song",
+        "farm animals for kids",
+        "kids songs",
+        "sing along",
+        "toddler songs",
+        "baby songs",
+        "bubbly ducks"
       ]
     },
     {
@@ -271,6 +331,24 @@
       "playlists": [
         "ABC"
       ]
+    },
+    {
+      "file": "videos/compilation-1.mp4",
+      "status": "ready",
+      "playlists": [],
+      "title": "Learn Colors, Numbers, Shapes & Animal Sounds | 15 Minutes Toddler Learning | Bubbly Ducks",
+      "description": "15 minutes of gentle learning for babies and toddlers (ages 1–3)! 🦆\n\nIn this compilation:\n00:00 Colors with Animals\n01:44 Count to 10 with Animals\n03:33 Shapes for Little Ones\n05:36 Animal Sounds on the Farm\n07:58 Yummy Fruits and Colors\n09:47 Ocean Animals\n11:28 Ten Little Ducks\n13:06 Find the Color!\n\nSlow pace, simple English words, friendly animals and soft music. Subscribe to Bubbly Ducks for new videos every day!",
+      "tags": [
+        "toddler learning videos",
+        "learn colors",
+        "learn numbers",
+        "shapes for toddlers",
+        "animal sounds",
+        "compilation for kids",
+        "baby learning video",
+        "educational video for kids",
+        "bubbly ducks"
+      ]
     }
   ],
   "playlists": {
@@ -278,6 +356,7 @@
     "Numbers": null,
     "ABC": null,
     "Animals": null,
-    "Learn & Play": null
+    "Learn & Play": null,
+    "Songs & Rhymes": null
   }
 }
