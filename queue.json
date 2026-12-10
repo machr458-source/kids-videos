@@ -1,10 +1,10 @@
 {
-  "note": "Release queue for the kids YouTube channel. The daily task uploads the first entry with status 'ready', then marks it 'published'. After uploading, add the video to each playlist in its 'playlists' list using the ids in the top-level 'playlists' map (find ids by title if null). Channel: Bubbly Ducks (@bubblyduckskids, UCY0T8MnQFzrVZYBrphjfQTg).",
+  "note": "Uploads now go via Chrome/YouTube Studio on user's PC (scheduled daily 16:00). Only 'ready' entries remain to upload; next free date 2026-12-20.",
   "youtube_account": "PENDING_NEW_CHANNEL",
   "videos": [
     {
       "file": "videos/colors-with-animals.mp4",
-      "status": "ready",
+      "status": "published",
       "title": "Learn Colors with Animals for Toddlers | Red, Blue, Yellow & More",
       "playlists": [
         "Colors & Shapes"
@@ -21,11 +21,14 @@
         "colours for kids",
         "preschool",
         "bubbly ducks"
-      ]
+      ],
+      "youtube_id": "xdulxzi91pI",
+      "published_via": "chrome",
+      "published_at": "2026-12-10"
     },
     {
       "file": "videos/count-to-10-with-animals.mp4",
-      "status": "ready",
+      "status": "scheduled",
       "title": "Count to 10 with Animals for Toddlers | Learn Numbers 1 to 10",
       "description": "Let's count from 1 to 10 with cute animal friends! 🐳🐻🐷🐙🐸🦆🐟🦀🐱🐰\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA gentle counting video for babies and toddlers (ages 1–3). Each number appears big and clear, then the animals pop in one by one while we count together:\n1 whale, 2 bears, 3 pigs, 4 octopuses, 5 frogs, 6 ducks, 7 fish, 8 crabs, 9 cats, 10 bunnies.\n\nSlow pace, simple words and soft music — great for first numbers and early learning.",
       "tags": [
@@ -42,11 +45,14 @@
       ],
       "playlists": [
         "Numbers"
-      ]
+      ],
+      "youtube_id": "knm_1vyKzaU",
+      "publish_at": "2026-12-11T16:00+01:00",
+      "published_via": "chrome"
     },
     {
       "file": "videos/christmas-dance-party.mp4",
-      "status": "ready",
+      "status": "scheduled",
       "playlists": [
         "Learn & Play"
       ],
@@ -62,11 +68,14 @@
         "christmas for toddlers",
         "high contrast baby video",
         "bubbly ducks"
-      ]
+      ],
+      "youtube_id": "P0gpC_z2Ccw",
+      "publish_at": "2026-12-12T16:00+01:00",
+      "published_via": "chrome"
     },
     {
       "file": "videos/we-wish-you.mp4",
-      "status": "ready",
+      "status": "scheduled",
       "title": "We Wish You a Merry Christmas 🎄 Christmas Song for Kids & Toddlers | Bubbly Ducks",
       "description": "Sing along with Bubbly the duck! 🦆🎅 A cheerful Christmas song for babies, toddlers and preschoolers, with a sparkling Christmas tree, a happy snowman and falling snow.\n\nMerry Christmas and a Happy New Year from Bubbly Ducks! ❄️\n\nSubscribe for new songs and learning videos every day!\n\n#christmassongs #kidssongs #toddlers #nurseryrhymes #bubblyducks",
       "tags": [
@@ -85,11 +94,14 @@
       ],
       "playlists": [
         "Songs & Rhymes"
-      ]
+      ],
+      "youtube_id": "g1taS4Lf6ww",
+      "publish_at": "2026-12-13T16:00+01:00",
+      "published_via": "chrome"
     },
     {
       "file": "videos/twinkle-twinkle.mp4",
-      "status": "ready",
+      "status": "scheduled",
       "playlists": [
         "Songs & Rhymes"
       ],
@@ -105,11 +117,14 @@
         "sing along",
         "toddler songs",
         "bubbly ducks"
-      ]
+      ],
+      "youtube_id": "19ZLZUWvkP0",
+      "publish_at": "2026-12-14T16:00+01:00",
+      "published_via": "chrome"
     },
     {
       "file": "videos/bubblys-christmas-tree.mp4",
-      "status": "ready",
+      "status": "scheduled",
       "playlists": [
         "Learn & Play"
       ],
@@ -125,11 +140,14 @@
         "bubbly the duck",
         "baby learning video",
         "bubbly ducks"
-      ]
+      ],
+      "youtube_id": "2Ppe602YJgI",
+      "publish_at": "2026-12-15T16:00+01:00",
+      "published_via": "chrome"
     },
     {
       "file": "videos/bubblys-bath-time.mp4",
-      "status": "ready",
+      "status": "scheduled",
       "playlists": [
         "Learn & Play"
       ],
@@ -145,11 +163,14 @@
         "bubbly the duck",
         "baby learning video",
         "bubbly ducks"
-      ]
+      ],
+      "youtube_id": "B2usaZOppt4",
+      "publish_at": "2026-12-16T16:00+01:00",
+      "published_via": "chrome"
     },
     {
       "file": "videos/shapes-for-little-ones.mp4",
-      "status": "ready",
+      "status": "scheduled",
       "title": "Learn Shapes for Toddlers | Circle, Square, Triangle, Star & More",
       "description": "Let's learn shapes together! 🔴🟦🔺⭐💗\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA gentle shapes video for babies and toddlers (ages 1–3). Each shape is traced, comes to life with a happy face, and then we find it in everyday things:\nCircle – a ball\nSquare – a present\nTriangle – a slice of pizza\nStar – a starfish\nHeart – a balloon\nRectangle – a door\nOval – an egg\nDiamond – a kite\n\nAfter each shape your child gets a moment to say it out loud. Slow pace, simple words and soft music.",
       "tags": [
@@ -166,11 +187,14 @@
       ],
       "playlists": [
         "Colors & Shapes"
-      ]
+      ],
+      "youtube_id": "1RJm-7IiL-A",
+      "publish_at": "2026-12-17T16:00+01:00",
+      "published_via": "chrome"
     },
     {
       "file": "videos/animal-sounds-on-the-farm.mp4",
-      "status": "ready",
+      "status": "scheduled",
       "title": "Animal Sounds for Toddlers | Farm Animals: Cow, Dog, Sheep & More",
       "description": "What do the animals say? Let's find out! 🐮🐶🐑🐱🦆🐷🐸🐓\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA gentle farm animal sounds video for babies and toddlers (ages 1–3). We meet each animal, guess its sound, and then say it together:\nCow – moo!\nDog – woof!\nSheep – baa!\nCat – meow!\nDuck – quack!\nPig – oink!\nFrog – ribbit!\nRooster – cock-a-doodle-doo!\n\nSlow pace, simple words and soft music — perfect for first words and animal sounds.",
       "tags": [
@@ -187,11 +211,14 @@
       ],
       "playlists": [
         "Animals"
-      ]
+      ],
+      "youtube_id": "YmxfhN1sUpc",
+      "publish_at": "2026-12-18T16:00+01:00",
+      "published_via": "chrome"
     },
     {
       "file": "videos/dancing-fruit-party.mp4",
-      "status": "ready",
+      "status": "scheduled",
       "playlists": [
         "Learn & Play"
       ],
@@ -207,7 +234,10 @@
         "toddler music",
         "fun animation for babies",
         "bubbly ducks"
-      ]
+      ],
+      "youtube_id": "rnoBwuKh21c",
+      "publish_at": "2026-12-19T16:00+01:00",
+      "published_via": "chrome"
     },
     {
       "file": "videos/ocean-animals.mp4",
@@ -465,5 +495,6 @@
     "Animals": null,
     "Learn & Play": null,
     "Songs & Rhymes": null
-  }
+  },
+  "youtube_channel": "UCY0T8MnQFzrVZYBrphjfQTg"
 }
