@@ -59,6 +59,108 @@
         "preschool",
         "educational video for kids"
       ]
+    },
+    {
+      "file": "videos/ocean-animals.mp4",
+      "status": "ready",
+      "title": "Ocean Animals for Toddlers | Fish, Crab, Whale, Turtle & More",
+      "description": "Let's dive into the ocean and meet the sea animals! 🐟🦀🐙🐳🐢🪼⭐\n\nA gentle learning video for babies and toddlers (ages 1–3). We meet 7 friendly sea animals:\nFish – swim, swim, swim!\nCrab – walks sideways\nOctopus – eight long arms\nWhale – very, very big\nTurtle – swims slowly\nJellyfish – wiggles and jiggles\nStarfish – sleeps on the sand\n\nAfter each animal, your child gets a moment to say its name. Slow pace, simple words and soft music.",
+      "tags": [
+        "ocean animals for kids",
+        "sea animals for toddlers",
+        "under the sea",
+        "fish crab whale turtle",
+        "animal names",
+        "toddler learning",
+        "baby learning video",
+        "first words",
+        "educational video for kids"
+      ]
+    },
+    {
+      "file": "videos/yummy-fruits-and-colors.mp4",
+      "status": "ready",
+      "title": "Learn Fruits and Colors for Toddlers | Apple, Banana, Grapes & More",
+      "description": "Let's learn yummy fruits and their colors! 🍎🍊🍌🍉🫐🍇🍑🥥\n\nA gentle learning video for babies and toddlers (ages 1–3). Each smiling fruit teaches a color:\nRed apple, orange orange, yellow banana, green watermelon, blue blueberries, purple grapes, pink peach and brown coconut.\n\nAfter each fruit your child gets a moment to say its name. Slow pace, simple words and soft music — great for first words, food and colors.",
+      "tags": [
+        "fruits for toddlers",
+        "learn fruits",
+        "fruit names for kids",
+        "fruits and colors",
+        "learn colors",
+        "toddler learning",
+        "baby learning video",
+        "first words",
+        "educational video for kids"
+      ]
+    },
+    {
+      "file": "videos/ten-little-ducks.mp4",
+      "status": "ready",
+      "title": "Ten Little Ducks | Counting Down from 10 to 1 for Toddlers",
+      "description": "Ten little ducks are swimming in the pond! 🦆🦆🦆\n\nA gentle counting-down video for babies and toddlers (ages 1–3). Each time, one little duck says quack and swims away: ten, nine, eight… all the way to one. And then Mommy Duck calls, and all ten little ducks come back!\n\nGreat for numbers 1 to 10, counting backwards and early math. Slow pace, simple words and happy music.",
+      "tags": [
+        "ten little ducks",
+        "counting down",
+        "count backwards from 10",
+        "numbers for toddlers",
+        "counting for kids",
+        "ducks for kids",
+        "toddler learning",
+        "baby learning video",
+        "educational video for kids"
+      ]
+    },
+    {
+      "file": "videos/big-and-small.mp4",
+      "status": "ready",
+      "title": "Big and Small for Toddlers | Learn Opposites with Animals",
+      "description": "Big or small? Let's find out! 🦆🐻🐷🐸🐱🐰\n\nA gentle learning video about opposites for babies and toddlers (ages 1–3). We meet a big animal and a small animal — a big duck and a small duck, a big bear and a small bear — and then your child finds the small one!\n\nGreat for first words, sizes and early concepts. Slow pace, simple words and soft music.",
+      "tags": [
+        "big and small",
+        "opposites for toddlers",
+        "learn opposites",
+        "sizes for kids",
+        "big small animals",
+        "toddler learning",
+        "baby learning video",
+        "first words",
+        "educational video for kids"
+      ]
+    },
+    {
+      "file": "videos/find-the-color.mp4",
+      "status": "ready",
+      "title": "Find the Color! Fun Color Game for Toddlers | Learn Colors",
+      "description": "Can you find the color? Let's play! 🔴🟡🔵🟢🩷🟠🟣🟤\n\nA fun, gentle color game for babies and toddlers (ages 1–3). Three animal friends appear and we ask: Where is the red one? Your child gets time to point and find it — then we show the answer with a happy surprise!\n\nGreat for practicing colors after watching our Colors with Animals video. Slow pace, simple words and soft music.",
+      "tags": [
+        "find the color",
+        "color game for toddlers",
+        "learn colors",
+        "colors for kids",
+        "color quiz",
+        "toddler learning",
+        "baby learning video",
+        "preschool games",
+        "educational video for kids"
+      ]
+    },
+    {
+      "file": "videos/good-night-animals.mp4",
+      "status": "ready",
+      "title": "Good Night, Little Animals | Calm Bedtime Video for Toddlers",
+      "description": "It's getting dark… time to say good night! 🌙✨\n\nA calm, slow bedtime video for babies and toddlers (ages 1–3). One by one, sleepy animal friends close their eyes: the bunny, the duck, the bear, the pig, the cat, the sheep, the frog and the cow. Soft lullaby music under a starry sky.\n\nPerfect for winding down before sleep. Sweet dreams, little friend!",
+      "tags": [
+        "good night",
+        "bedtime video for toddlers",
+        "bedtime for kids",
+        "calm video for babies",
+        "sleepy animals",
+        "lullaby",
+        "toddler bedtime routine",
+        "baby sleep video",
+        "educational video for kids"
+      ]
     }
   ]
 }
