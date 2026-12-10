@@ -561,5 +561,32 @@
   "shorts": {
     "scheduled": "8 Shorts uploaded, daily 10:00 from 2026-12-11 (first 2026-12-10 18:00)",
     "files": "shorts/"
-  }
+  },
+  "videos3d": [
+    {
+      "slug": "bath-time",
+      "file": "videos3d/bath-time.mp4",
+      "thumb": "thumbs3d/bath-time.jpg",
+      "status": "ready",
+      "title": "Bath Time Song | Bubbly Ducks | Nursery Rhymes & Kids Songs",
+      "description": "Splash, splash, splash! It's bath time with Bubbly the duck! 🦆🛁\nSing along as Bubbly cleans his head, arms, tummy and toes. A happy bath song that helps toddlers learn body parts and enjoy their bath routine.\n\nLyrics:\nIt's bath time,\nSplash, splash, splash!\n\nI clean my head,\nI clean my head!\n\nI clean my arms,\nI clean my arms!\n\nI clean my tummy,\nI clean my tummy!\n\nI clean my toes,\nI clean my toes!\n\nBubbles, bubbles,\nClean and bright!\n\nSplash, splash, splash!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+      "tags": [
+        "bath song",
+        "bath time song",
+        "bath time for kids",
+        "body parts song",
+        "nursery rhymes",
+        "kids songs",
+        "toddler songs",
+        "baby songs",
+        "songs for toddlers",
+        "learn body parts",
+        "bubbly ducks",
+        "sing along",
+        "3d cartoon for kids"
+      ],
+      "playlist": "Songs & Rhymes",
+      "qa": "Whisper PASS 100% (s2), second listen OK, karaoke OK, visual OK"
+    }
+  ]
 }
