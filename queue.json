@@ -552,7 +552,7 @@
       "slug": "yummy-veggies",
       "file": "videos3d/yummy-veggies.mp4",
       "thumb": "thumbs3d/yummy-veggies.jpg",
-      "status": "ready",
+      "status": "scheduled",
       "title": "Yummy Veggies Song | Bubbly Ducks | Nursery Rhymes & Kids Songs",
       "description": "Do you like carrots? Yes, I do! 🥕🍅 Sing along with Bubbly the duck in this happy call-and-response song about yummy vegetables.\nA fun way for toddlers to learn vegetable names and enjoy healthy food.\n\nLyrics:\nDo you like carrots?\nYes, I do!\n\nDo you like potatoes?\nYes, I do!\n\nDo you like corn?\nYes, I do!\n\nDo you like tomatoes?\nYes, I do!\n\nYummy, yummy,\nIn my tummy!\nYummy, yummy,\nIn my tummy!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
       "tags": [
@@ -570,7 +570,9 @@
         "3d cartoon for kids"
       ],
       "playlist": "Songs & Rhymes",
-      "qa": "Whisper PASS (QA earlier), karaoke OK, visual OK"
+      "qa": "Whisper PASS (QA earlier), karaoke OK, visual OK",
+      "youtube_id": "1Jnb0hzvmts",
+      "publish_at": "2026-12-11T08:00+01:00"
     }
   ],
   "playlists": {
