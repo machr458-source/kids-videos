@@ -651,6 +651,30 @@
       "qa": "Whisper PASS, karaoke OK, visual OK",
       "youtube_id": "pM5odotScgM",
       "publish_at": "2026-12-11T17:00+01:00"
+    },
+    {
+      "slug": "brush-your-teeth",
+      "file": "videos3d/brush-your-teeth.mp4",
+      "thumb": "thumbs3d/brush-your-teeth.jpg",
+      "status": "ready",
+      "title": "Brush Your Teeth Song | Bubbly Ducks | Nursery Rhymes & Kids Songs",
+      "description": "Brush my teeth, brush my teeth! 🪥😁 Brush up and down and round and round with Bubbly the duck.\nA happy morning routine song that makes toothbrushing fun for toddlers.\n\nLyrics:\nBrush my teeth,\nBrush my teeth!\n\nUp and down,\nUp and down!\n\nRound and round,\nRound and round!\n\nTop teeth, bottom teeth,\nTop teeth, bottom teeth!\n\nShiny teeth,\nHappy smile!\n\nClean and bright,\nClean and bright!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+      "tags": [
+        "brush your teeth song",
+        "toothbrushing song for kids",
+        "brush teeth",
+        "morning routine song",
+        "healthy habits for kids",
+        "kids songs",
+        "toddler songs",
+        "nursery rhymes",
+        "baby songs",
+        "sing along",
+        "bubbly ducks",
+        "3d cartoon for kids"
+      ],
+      "playlist": "Songs & Rhymes",
+      "qa": "Whisper PASS 100% (round 3), 2nd listen OK, karaoke OK (2 repeat lines timed by hand), visual OK"
     }
   ],
   "playlists": {
