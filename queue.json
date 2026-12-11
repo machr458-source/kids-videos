@@ -682,7 +682,7 @@
       "slug": "clap-your-hands",
       "file": "videos3d/clap-your-hands.mp4",
       "thumb": "thumbs3d/clap-your-hands.jpg",
-      "status": "ready",
+      "status": "scheduled",
       "title": "Clap Your Hands | Action Song | Bubbly Ducks | Nursery Rhymes & Kids Songs",
       "description": "Clap your hands, tap your toes, jump up high and turn around! 👏🦆 Move and dance along with Bubbly the duck.\nA fun action song that gets toddlers moving.\n\nLyrics:\nClap, clap, clap your hands!\nClap your hands with me!\n\nTap, tap, tap your toes!\nTap your toes with me!\n\nJump, jump, jump up high!\nJump up high with me!\n\nTurn, turn, turn around!\nTurn around with me!\n\nLet's all dance,\nDance with me!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
       "tags": [
@@ -700,7 +700,9 @@
         "3d cartoon for kids"
       ],
       "playlist": "Songs & Rhymes",
-      "qa": "Whisper PASS (round 4, 'oh' ad-libs only), 2nd listen OK, karaoke adjusted to sung text, visual OK"
+      "qa": "Whisper PASS (round 4, 'oh' ad-libs only), 2nd listen OK, karaoke adjusted to sung text, visual OK",
+      "youtube_id": "pBJKuC_n28M",
+      "publish_at": "2026-12-13T16:00+01:00"
     }
   ],
   "playlists": {
@@ -836,7 +838,7 @@
       "file": "shorts3d/short-clap-your-hands.mp4",
       "title": "Clap Your Hands! 👏 Dance with Bubbly #shorts",
       "description": "Clap, tap, jump and turn with Bubbly the duck! 🦆 Full song on the Bubbly Ducks channel.\n\n#shorts #actionsong #kidssongs #toddlers #dance",
-      "status": "ready",
+      "status": "scheduled",
       "tags": [
         "shorts",
         "kids songs",
@@ -844,7 +846,9 @@
         "toddler songs",
         "bubbly ducks",
         "3d cartoon for kids"
-      ]
+      ],
+      "youtube_id": "6QYzL3YZpxo",
+      "publish_at": "2026-12-13T19:30+01:00"
     }
   ]
 }
