@@ -573,6 +573,30 @@
       "qa": "Whisper PASS (QA earlier), karaoke OK, visual OK",
       "youtube_id": "1Jnb0hzvmts",
       "publish_at": "2026-12-11T08:00+01:00"
+    },
+    {
+      "slug": "count-the-ducks",
+      "file": "videos3d/count-the-ducks.mp4",
+      "thumb": "thumbs3d/count-the-ducks.jpg",
+      "status": "ready",
+      "title": "Count the Ducks 1 to 5 | Bubbly Ducks | Nursery Rhymes & Kids Songs",
+      "description": "One little duck, swimming in the pond! 🦆💦 Count from one to five with Bubbly and his little duck friends.\nA gentle counting song that helps toddlers learn numbers 1 to 5.\n\nLyrics:\nOne little duck,\nSwimming in the pond!\n\nTwo little ducks,\nSwimming in the pond!\n\nThree little ducks,\nSwimming in the pond!\n\nFour little ducks,\nSwimming in the pond!\n\nFive little ducks,\nSwimming in the pond!\n\nCount with me,\nOne, two, three, four, five!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+      "tags": [
+        "counting song for kids",
+        "count to 5",
+        "numbers song",
+        "little ducks song",
+        "ducks counting",
+        "kids songs",
+        "toddler songs",
+        "nursery rhymes",
+        "baby songs",
+        "learn numbers",
+        "bubbly ducks",
+        "3d cartoon for kids"
+      ],
+      "playlist": "Songs & Rhymes",
+      "qa": "Whisper PASS, 2nd listen OK (sung 'in a pond' x2, karaoke adjusted), karaoke OK, visual OK"
     }
   ],
   "playlists": {
