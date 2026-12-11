@@ -702,7 +702,7 @@
       "title": "Bath Time! Splash Splash 🛁 #shorts",
       "description": "Splash, splash, splash! Bath time with Bubbly the duck. 🦆 Full song on the Bubbly Ducks channel.\n\n#shorts #kidssongs #bathtime #toddlers #nurseryrhymes",
       "publish_at": "2026-12-11T12:30+01:00",
-      "status": "ready",
+      "status": "scheduled",
       "tags": [
         "shorts",
         "kids songs",
@@ -710,7 +710,8 @@
         "nursery rhymes",
         "bubbly ducks",
         "3d cartoon for kids"
-      ]
+      ],
+      "youtube_id": "rfLIp73L108"
     },
     {
       "slug": "short-yummy-veggies",
@@ -718,7 +719,7 @@
       "title": "Do You Like Carrots? 🥕 Yes, I Do! #shorts",
       "description": "Sing the yummy veggies song with Bubbly the duck! 🦆 Full song on the Bubbly Ducks channel.\n\n#shorts #kidssongs #vegetables #toddlers #nurseryrhymes",
       "publish_at": "2026-12-11T19:30+01:00",
-      "status": "ready",
+      "status": "scheduled",
       "tags": [
         "shorts",
         "kids songs",
@@ -726,7 +727,8 @@
         "nursery rhymes",
         "bubbly ducks",
         "3d cartoon for kids"
-      ]
+      ],
+      "youtube_id": "pyc2Ozjlmi4"
     },
     {
       "slug": "short-count-the-ducks",
@@ -734,7 +736,7 @@
       "title": "Count the Ducks 1, 2, 3! 🦆 #shorts",
       "description": "Count the little ducks with Bubbly! 🦆 Full song on the Bubbly Ducks channel.\n\n#shorts #countingsong #kidssongs #toddlers #learnnumbers",
       "publish_at": "2026-12-12T10:00+01:00",
-      "status": "ready",
+      "status": "scheduled",
       "tags": [
         "shorts",
         "kids songs",
@@ -742,7 +744,8 @@
         "nursery rhymes",
         "bubbly ducks",
         "3d cartoon for kids"
-      ]
+      ],
+      "youtube_id": "oVx4PlStGMM"
     },
     {
       "slug": "short-twinkle-twinkle",
@@ -750,7 +753,7 @@
       "title": "Twinkle Twinkle Little Star ⭐ #shorts",
       "description": "A gentle lullaby with Bubbly the duck. 🌙 Full song on the Bubbly Ducks channel.\n\n#shorts #lullaby #nurseryrhymes #toddlers #bedtime",
       "publish_at": "2026-12-12T19:30+01:00",
-      "status": "ready",
+      "status": "scheduled",
       "tags": [
         "shorts",
         "kids songs",
@@ -758,7 +761,8 @@
         "nursery rhymes",
         "bubbly ducks",
         "3d cartoon for kids"
-      ]
+      ],
+      "youtube_id": "ErQSZz5csP4"
     },
     {
       "slug": "short-learn-colors",
@@ -766,7 +770,7 @@
       "title": "Learn Colors with Bubbly! 🔴🔵🟡🟢 #shorts",
       "description": "Red, blue, yellow, green! Learn colors with Bubbly the duck. 🦆 Full song on the Bubbly Ducks channel.\n\n#shorts #learncolors #kidssongs #toddlers #babylearning",
       "publish_at": "2026-12-13T10:00+01:00",
-      "status": "ready",
+      "status": "scheduled",
       "tags": [
         "shorts",
         "kids songs",
@@ -774,7 +778,8 @@
         "nursery rhymes",
         "bubbly ducks",
         "3d cartoon for kids"
-      ]
+      ],
+      "youtube_id": "u4583Szkt5A"
     }
   ]
 }
