@@ -599,6 +599,30 @@
       "qa": "Whisper PASS, 2nd listen OK (sung 'in a pond' x2, karaoke adjusted), karaoke OK, visual OK",
       "youtube_id": "aM73mV4iNH8",
       "publish_at": "2026-12-11T11:00+01:00"
+    },
+    {
+      "slug": "twinkle-twinkle-3d",
+      "file": "videos3d/twinkle-twinkle.mp4",
+      "thumb": "thumbs3d/twinkle-twinkle.jpg",
+      "status": "ready",
+      "title": "Twinkle Twinkle Little Star | Bubbly Ducks | Nursery Rhymes & Kids Songs",
+      "description": "Twinkle, twinkle, little star ⭐🌙 Sing the classic lullaby with Bubbly the duck under a starry night sky.\nA calm, gentle nursery rhyme for bedtime and quiet time.\n\nLyrics:\nTwinkle, twinkle, little star,\nHow I wonder what you are!\nUp above the world so high,\nLike a diamond in the sky.\nTwinkle, twinkle, little star,\nHow I wonder what you are!\n\nTwinkle, twinkle, little star,\nHow I wonder what you are!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+      "tags": [
+        "twinkle twinkle little star",
+        "lullaby for babies",
+        "bedtime song",
+        "nursery rhymes",
+        "kids songs",
+        "toddler songs",
+        "baby songs",
+        "sleep song",
+        "sing along",
+        "night song for kids",
+        "bubbly ducks",
+        "3d cartoon for kids"
+      ],
+      "playlist": "Songs & Rhymes",
+      "qa": "Whisper PASS, 2nd listen OK, karaoke OK, visual OK"
     }
   ],
   "playlists": {
