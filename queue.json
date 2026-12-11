@@ -495,7 +495,7 @@
   },
   {
    "file": "videos/good-night-animals.mp4",
-   "status": "held-private",
+   "status": "ready-reupload",
    "title": "Good Night, Little Animals | Calm Bedtime Video for Toddlers",
    "description": "It's getting dark… time to say good night! 🌙✨\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA calm, slow bedtime video for babies and toddlers (ages 1–3). One by one, sleepy animal friends close their eyes: the bunny, the duck, the bear, the pig, the cat, the sheep, the frog and the cow. Soft lullaby music under a starry sky.\n\nPerfect for winding down before sleep. Sweet dreams, little friend!",
    "tags": [
@@ -514,9 +514,12 @@
     "Learn & Play"
    ],
    "youtube_id": "IqkkZ2weIro",
-   "publish_at": "2026-12-27T16:00+01:00",
+   "publish_at": "2026-12-18T13:00+01:00",
    "published_via": "chrome",
-   "qa": "final check: bear yawn 'Aaah' heard as 'Ayla' by 2 models -> fix before re-upload"
+   "qa": "yawn line removed, Whisper final check: only scripted shh",
+   "slug": "re-good-night-animals",
+   "thumb": "thumbs/good-night-animals.jpg",
+   "playlist": "Learn & Play"
   },
   {
    "file": "videos/wild-animals.mp4",
