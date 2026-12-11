@@ -630,7 +630,7 @@
       "slug": "learn-colors",
       "file": "videos3d/learn-colors.mp4",
       "thumb": "thumbs3d/learn-colors.jpg",
-      "status": "ready",
+      "status": "scheduled",
       "title": "Learn Colors Song | Bubbly Ducks | Nursery Rhymes & Kids Songs",
       "description": "Red, blue, yellow, green! 🔴🔵🟡🟢 Learn colors with Bubbly the duck and his bouncy colored balls.\nA simple, catchy colors song for babies and toddlers.\n\nLyrics:\nRed, red, red!\nI can see red!\n\nBlue, blue, blue!\nI can see blue!\n\nYellow, yellow, yellow!\nI can see yellow!\n\nGreen, green, green!\nI can see green!\n\nColors, colors,\nLook and see!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
       "tags": [
@@ -648,7 +648,9 @@
         "3d cartoon for kids"
       ],
       "playlist": "Songs & Rhymes",
-      "qa": "Whisper PASS, karaoke OK, visual OK"
+      "qa": "Whisper PASS, karaoke OK, visual OK",
+      "youtube_id": "pM5odotScgM",
+      "publish_at": "2026-12-11T17:00+01:00"
     }
   ],
   "playlists": {
