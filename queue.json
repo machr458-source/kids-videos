@@ -1,5 +1,5 @@
 {
-  "note": "2026-12-10: all old 2D videos and Shorts set to Private; channel restarts with bubbly-studio skill + 3D Bubbly.",
+  "note": "3D era: starter batch 5 videos (Dec 10-11), then one new video daily at 16:00 + Shorts 10:00/19:30.",
   "youtube_account": "PENDING_NEW_CHANNEL",
   "videos": [
     {
@@ -656,7 +656,7 @@
       "slug": "brush-your-teeth",
       "file": "videos3d/brush-your-teeth.mp4",
       "thumb": "thumbs3d/brush-your-teeth.jpg",
-      "status": "ready",
+      "status": "scheduled",
       "title": "Brush Your Teeth Song | Bubbly Ducks | Nursery Rhymes & Kids Songs",
       "description": "Brush my teeth, brush my teeth! 🪥😁 Brush up and down and round and round with Bubbly the duck.\nA happy morning routine song that makes toothbrushing fun for toddlers.\n\nLyrics:\nBrush my teeth,\nBrush my teeth!\n\nUp and down,\nUp and down!\n\nRound and round,\nRound and round!\n\nTop teeth, bottom teeth,\nTop teeth, bottom teeth!\n\nShiny teeth,\nHappy smile!\n\nClean and bright,\nClean and bright!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
       "tags": [
@@ -674,7 +674,9 @@
         "3d cartoon for kids"
       ],
       "playlist": "Songs & Rhymes",
-      "qa": "Whisper PASS 100% (round 3), 2nd listen OK, karaoke OK (2 repeat lines timed by hand), visual OK"
+      "qa": "Whisper PASS 100% (round 3), 2nd listen OK, karaoke OK (2 repeat lines timed by hand), visual OK",
+      "youtube_id": "nTYGz025l4o",
+      "publish_at": "2026-12-12T16:00+01:00"
     }
   ],
   "playlists": {
