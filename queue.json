@@ -4,7 +4,7 @@
  "videos": [
   {
    "file": "videos/colors-with-animals.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "title": "Learn Colors with Animals for Toddlers | Red, Blue, Yellow & More",
    "playlists": [
     "Colors & Shapes"
@@ -24,11 +24,16 @@
    ],
    "youtube_id": "xdulxzi91pI",
    "published_via": "chrome",
-   "published_at": "2026-12-10"
+   "published_at": "2026-12-10",
+   "slug": "re-colors-with-animals",
+   "thumb": "thumbs/colors-with-animals.jpg",
+   "playlist": "Colors & Shapes",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)",
+   "publish_at": "2026-12-11T13:00+01:00"
   },
   {
    "file": "videos/count-to-10-with-animals.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "title": "Count to 10 with Animals for Toddlers | Learn Numbers 1 to 10",
    "description": "Let's count from 1 to 10 with cute animal friends! 🐳🐻🐷🐙🐸🦆🐟🦀🐱🐰\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA gentle counting video for babies and toddlers (ages 1–3). Each number appears big and clear, then the animals pop in one by one while we count together:\n1 whale, 2 bears, 3 pigs, 4 octopuses, 5 frogs, 6 ducks, 7 fish, 8 crabs, 9 cats, 10 bunnies.\n\nSlow pace, simple words and soft music — great for first numbers and early learning.",
    "tags": [
@@ -47,12 +52,16 @@
     "Numbers"
    ],
    "youtube_id": "knm_1vyKzaU",
-   "publish_at": "2026-12-11T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-11T21:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-count-to-10-with-animals",
+   "thumb": "thumbs/count-to-10-with-animals.jpg",
+   "playlist": "Numbers",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/christmas-dance-party.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "playlists": [
     "Learn & Play"
    ],
@@ -70,12 +79,16 @@
     "bubbly ducks"
    ],
    "youtube_id": "P0gpC_z2Ccw",
-   "publish_at": "2026-12-12T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-12T08:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-christmas-dance-party",
+   "thumb": "thumbs/christmas-dance-party.jpg",
+   "playlist": "Learn & Play",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/we-wish-you.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "title": "We Wish You a Merry Christmas 🎄 Christmas Song for Kids & Toddlers | Bubbly Ducks",
    "description": "Sing along with Bubbly the duck! 🦆🎅 A cheerful Christmas song for babies, toddlers and preschoolers, with a sparkling Christmas tree, a happy snowman and falling snow.\n\nMerry Christmas and a Happy New Year from Bubbly Ducks! ❄️\n\nSubscribe for new songs and learning videos every day!\n\n#christmassongs #kidssongs #toddlers #nurseryrhymes #bubblyducks",
    "tags": [
@@ -96,12 +109,16 @@
     "Songs & Rhymes"
    ],
    "youtube_id": "g1taS4Lf6ww",
-   "publish_at": "2026-12-13T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-12T13:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-we-wish-you",
+   "thumb": "thumbs/we-wish-you.jpg",
+   "playlist": "Songs & Rhymes",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/twinkle-twinkle.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "playlists": [
     "Songs & Rhymes"
    ],
@@ -119,12 +136,16 @@
     "bubbly ducks"
    ],
    "youtube_id": "19ZLZUWvkP0",
-   "publish_at": "2026-12-14T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-12T21:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-twinkle-twinkle",
+   "thumb": "thumbs/twinkle-twinkle.jpg",
+   "playlist": "Songs & Rhymes",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/bubblys-christmas-tree.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "playlists": [
     "Learn & Play"
    ],
@@ -142,12 +163,16 @@
     "bubbly ducks"
    ],
    "youtube_id": "2Ppe602YJgI",
-   "publish_at": "2026-12-15T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-13T08:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-bubblys-christmas-tree",
+   "thumb": "thumbs/bubblys-christmas-tree.jpg",
+   "playlist": "Learn & Play",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/bubblys-bath-time.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "playlists": [
     "Learn & Play"
    ],
@@ -165,12 +190,16 @@
     "bubbly ducks"
    ],
    "youtube_id": "B2usaZOppt4",
-   "publish_at": "2026-12-16T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-13T13:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-bubblys-bath-time",
+   "thumb": "thumbs/bubblys-bath-time.jpg",
+   "playlist": "Learn & Play",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/shapes-for-little-ones.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "title": "Learn Shapes for Toddlers | Circle, Square, Triangle, Star & More",
    "description": "Let's learn shapes together! 🔴🟦🔺⭐💗\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA gentle shapes video for babies and toddlers (ages 1–3). Each shape is traced, comes to life with a happy face, and then we find it in everyday things:\nCircle – a ball\nSquare – a present\nTriangle – a slice of pizza\nStar – a starfish\nHeart – a balloon\nRectangle – a door\nOval – an egg\nDiamond – a kite\n\nAfter each shape your child gets a moment to say it out loud. Slow pace, simple words and soft music.",
    "tags": [
@@ -189,12 +218,16 @@
     "Colors & Shapes"
    ],
    "youtube_id": "1RJm-7IiL-A",
-   "publish_at": "2026-12-17T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-13T21:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-shapes-for-little-ones",
+   "thumb": "thumbs/shapes-for-little-ones.jpg",
+   "playlist": "Colors & Shapes",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/animal-sounds-on-the-farm.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "title": "Animal Sounds for Toddlers | Farm Animals: Cow, Dog, Sheep & More",
    "description": "What do the animals say? Let's find out! 🐮🐶🐑🐱🦆🐷🐸🐓\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA gentle farm animal sounds video for babies and toddlers (ages 1–3). We meet each animal, guess its sound, and then say it together:\nCow – moo!\nDog – woof!\nSheep – baa!\nCat – meow!\nDuck – quack!\nPig – oink!\nFrog – ribbit!\nRooster – cock-a-doodle-doo!\n\nSlow pace, simple words and soft music — perfect for first words and animal sounds.",
    "tags": [
@@ -213,12 +246,16 @@
     "Animals"
    ],
    "youtube_id": "YmxfhN1sUpc",
-   "publish_at": "2026-12-18T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-14T08:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-animal-sounds-on-the-farm",
+   "thumb": "thumbs/animal-sounds-on-the-farm.jpg",
+   "playlist": "Animals",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/dancing-fruit-party.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "playlists": [
     "Learn & Play"
    ],
@@ -236,12 +273,16 @@
     "bubbly ducks"
    ],
    "youtube_id": "rnoBwuKh21c",
-   "publish_at": "2026-12-19T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-14T13:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-dancing-fruit-party",
+   "thumb": "thumbs/dancing-fruit-party.jpg",
+   "playlist": "Learn & Play",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/bubbly-builds-a-snowman.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "title": "Bubbly Builds a Snowman! ⛄ Big, Medium, Small, Counting & Colors | Winter for Toddlers",
    "description": "Brr, it's snowing! ❄️ Let's build a snowman with Bubbly! 🦆⛄\n\nJoin Bubbly, our little duck with a blue bow tie (and a cozy green hat!), as he rolls a big, a medium and a small snowball, then adds two eyes, an orange carrot nose, three buttons, a red scarf and a blue hat.\n\nAlong the way your toddler learns sizes, counting and colors, and joins in with simple questions. A gentle, interactive winter story for babies and toddlers (ages 1–3) with simple English words and happy music.\n\nSubscribe to Bubbly Ducks for new videos every day!",
    "tags": [
@@ -261,12 +302,16 @@
     "Learn & Play"
    ],
    "youtube_id": "pGCoDlZxlUA",
-   "publish_at": "2026-12-20T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-14T21:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-bubbly-builds-a-snowman",
+   "thumb": "thumbs/bubbly-builds-a-snowman.jpg",
+   "playlist": "Learn & Play",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/ocean-animals.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "title": "Ocean Animals for Toddlers | Fish, Crab, Whale, Turtle & More",
    "description": "Let's dive into the ocean and meet the sea animals! 🐟🦀🐙🐳🐢🪼⭐\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA gentle learning video for babies and toddlers (ages 1–3). We meet 7 friendly sea animals:\nFish – swim, swim, swim!\nCrab – walks sideways\nOctopus – eight long arms\nWhale – very, very big\nTurtle – swims slowly\nJellyfish – wiggles and jiggles\nStarfish – sleeps on the sand\n\nAfter each animal, your child gets a moment to say its name. Slow pace, simple words and soft music.",
    "tags": [
@@ -285,12 +330,16 @@
     "Animals"
    ],
    "youtube_id": "8zvoHDHypxI",
-   "publish_at": "2026-12-21T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-15T08:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-ocean-animals",
+   "thumb": "thumbs/ocean-animals.jpg",
+   "playlist": "Animals",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/old-macdonald.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "playlists": [
     "Songs & Rhymes"
    ],
@@ -308,12 +357,16 @@
     "bubbly ducks"
    ],
    "youtube_id": "Q2brX8EY6lQ",
-   "publish_at": "2026-12-22T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-15T13:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-old-macdonald",
+   "thumb": "thumbs/old-macdonald.jpg",
+   "playlist": "Songs & Rhymes",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/yummy-fruits-and-colors.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "title": "Learn Fruits and Colors for Toddlers | Apple, Banana, Grapes & More",
    "description": "Let's learn yummy fruits and their colors! 🍎🍊🍌🍉🫐🍇🍑🥥\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA gentle learning video for babies and toddlers (ages 1–3). Each smiling fruit teaches a color:\nRed apple, orange orange, yellow banana, green watermelon, blue blueberries, purple grapes, pink peach and brown coconut.\n\nAfter each fruit your child gets a moment to say its name. Slow pace, simple words and soft music — great for first words, food and colors.",
    "tags": [
@@ -332,12 +385,16 @@
     "Colors & Shapes"
    ],
    "youtube_id": "pneBD3RW96Q",
-   "publish_at": "2026-12-23T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-15T21:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-yummy-fruits-and-colors",
+   "thumb": "thumbs/yummy-fruits-and-colors.jpg",
+   "playlist": "Colors & Shapes",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/ten-little-ducks.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "title": "Ten Little Ducks | Counting Down from 10 to 1 for Toddlers",
    "description": "Ten little ducks are swimming in the pond! 🦆🦆🦆\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA gentle counting-down video for babies and toddlers (ages 1–3). Each time, one little duck says quack and swims away: ten, nine, eight… all the way to one. And then Mommy Duck calls, and all ten little ducks come back!\n\nGreat for numbers 1 to 10, counting backwards and early math. Slow pace, simple words and happy music.",
    "tags": [
@@ -356,12 +413,16 @@
     "Numbers"
    ],
    "youtube_id": "S4_S22DL7t4",
-   "publish_at": "2026-12-24T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-16T08:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-ten-little-ducks",
+   "thumb": "thumbs/ten-little-ducks.jpg",
+   "playlist": "Numbers",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/big-and-small.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "title": "Big and Small for Toddlers | Learn Opposites with Animals",
    "description": "Big or small? Let's find out! 🦆🐻🐷🐸🐱🐰\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA gentle learning video about opposites for babies and toddlers (ages 1–3). We meet a big animal and a small animal — a big duck and a small duck, a big bear and a small bear — and then your child finds the small one!\n\nGreat for first words, sizes and early concepts. Slow pace, simple words and soft music.",
    "tags": [
@@ -380,12 +441,16 @@
     "Learn & Play"
    ],
    "youtube_id": "mjYY5_Q8xhc",
-   "publish_at": "2026-12-25T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-16T13:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-big-and-small",
+   "thumb": "thumbs/big-and-small.jpg",
+   "playlist": "Learn & Play",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/find-the-color.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "title": "Find the Color! Fun Color Game for Toddlers | Learn Colors",
    "description": "Can you find the color? Let's play! 🔴🟡🔵🟢🩷🟠🟣🟤\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA fun, gentle color game for babies and toddlers (ages 1–3). Three animal friends appear and we ask: Where is the red one? Your child gets time to point and find it — then we show the answer with a happy surprise!\n\nGreat for practicing colors after watching our Colors with Animals video. Slow pace, simple words and soft music.",
    "tags": [
@@ -404,8 +469,12 @@
     "Colors & Shapes"
    ],
    "youtube_id": "3wcAgCWimTY",
-   "publish_at": "2026-12-26T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-16T21:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-find-the-color",
+   "thumb": "thumbs/find-the-color.jpg",
+   "playlist": "Colors & Shapes",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/good-night-animals.mp4",
@@ -433,7 +502,7 @@
   },
   {
    "file": "videos/wild-animals.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "title": "Wild Animals for Toddlers | Lion, Monkey, Elephant, Giraffe & More",
    "description": "Let's go on a safari and meet the wild animals! 🦁🐵🐘🦒🦓🐯\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA gentle learning video for babies and toddlers (ages 1–3). We meet 6 friendly wild animals:\nLion – roar!\nMonkey – ooh ooh, ah ah!\nElephant – a long, long trunk\nGiraffe – a very long neck\nZebra – black and white stripes\nTiger – orange stripes\n\nAfter each animal your child gets a moment to say its name. Slow pace, simple words and soft music.",
    "tags": [
@@ -452,12 +521,16 @@
     "Animals"
    ],
    "youtube_id": "b_ELib3WiaI",
-   "publish_at": "2026-12-28T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-17T08:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-wild-animals",
+   "thumb": "thumbs/wild-animals.jpg",
+   "playlist": "Animals",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/abc-a-to-m.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "title": "ABC for Toddlers | Learn Letters A to M with Animals and Words",
    "description": "Let's learn the alphabet! A, B, C… 🔤\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA gentle ABC video for babies and toddlers (ages 1–3). Each letter appears big and clear, with a cute picture to remember it:\nA – apple, B – bear, C – cat, D – duck, E – elephant, F – fish, G – giraffe, H – heart, I – ice cream, J – jellyfish, K – kite, L – lion, M – monkey.\n\nWe say each letter together, and your child gets a moment to say it too. Part 2 (N to Z) is on our channel!",
    "tags": [
@@ -476,12 +549,16 @@
     "ABC"
    ],
    "youtube_id": "Uz2RxqP_--M",
-   "publish_at": "2026-12-29T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-17T13:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-abc-a-to-m",
+   "thumb": "thumbs/abc-a-to-m.jpg",
+   "playlist": "ABC",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/vehicles.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "title": "Things That Go! Vehicles and Their Sounds for Toddlers | Car, Bus, Train",
    "description": "Beep beep! Let's see what things go! 🚗🚌🚂🚒⛵✈️🚀\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA fun, gentle learning video for babies and toddlers (ages 1–3). We meet 7 friendly vehicles and the sounds they make:\nCar – beep, beep!\nBus – honk, honk!\nTrain – choo, choo!\nFire truck – nee-naw!\nBoat – toot, toot!\nAirplane – zoom!\nRocket – 3, 2, 1, blast off!\n\nAfter each vehicle your child gets a moment to say its name. Simple words and happy music.",
    "tags": [
@@ -500,12 +577,16 @@
     "Learn & Play"
    ],
    "youtube_id": "tszTifRumEM",
-   "publish_at": "2026-12-30T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-17T21:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-vehicles",
+   "thumb": "thumbs/vehicles.jpg",
+   "playlist": "Learn & Play",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/abc-n-to-z.mp4",
-   "status": "retired-private",
+   "status": "ready-reupload",
    "title": "ABC for Toddlers Part 2 | Learn Letters N to Z with Animals and Words",
    "description": "Let's finish the alphabet! N, O, P… all the way to Z! 🔤\n\nHosted by Bubbly, our friendly little duck with a blue bow tie! 🦆💙\n\nA gentle ABC video for babies and toddlers (ages 1–3). Each letter appears big and clear, with a cute picture to remember it:\nN – nest, O – octopus, P – pig, Q – queen's crown, R – rocket, S – sun, T – turtle, U – umbrella, V – van, W – whale, X – xylophone, Y – yo-yo, Z – zebra.\n\nWe say each letter together, and your child gets a moment to say it too. Watch Part 1 (A to M) on our channel!",
    "tags": [
@@ -524,8 +605,12 @@
     "ABC"
    ],
    "youtube_id": "vBol8bpNAKI",
-   "publish_at": "2026-12-31T16:00+01:00",
-   "published_via": "chrome"
+   "publish_at": "2026-12-18T08:00+01:00",
+   "published_via": "chrome",
+   "slug": "re-abc-n-to-z",
+   "thumb": "thumbs/abc-n-to-z.jpg",
+   "playlist": "ABC",
+   "qa": "2D remix: Whisper final check 0 unknown words (abc-n-to-z, animal sounds, old macdonald re-listened OK)"
   },
   {
    "file": "videos/compilation-1.mp4",
