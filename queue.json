@@ -708,7 +708,7 @@
    "slug": "merry-christmas",
    "file": "videos3d/merry-christmas.mp4",
    "thumb": "thumbs3d/merry-christmas.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Merry Christmas Song | Bubbly Ducks | Nursery Rhymes & Kids Songs",
    "description": "Snow is falling, bells are ringing! 🎄🦆 Sing a happy Christmas song with Bubbly the duck: snow, bells, a Christmas tree and presents.\nA gentle holiday song for babies and toddlers.\n\nLyrics:\nSnow is falling,\nSnow is falling!\n\nRing the bells,\nRing the bells!\n\nChristmas tree,\nChristmas tree!\n\nOpen presents,\nOpen presents!\n\nMerry Christmas,\nMerry Christmas to you!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -728,7 +728,8 @@
    ],
    "playlist": "Songs & Rhymes",
    "qa": "Whisper PASS 88.5% (round 2), 2nd listen OK, karaoke checked, visual OK (snow, tree, presents)",
-   "publish_at": "2026-12-14T16:00+01:00"
+   "publish_at": "2026-12-14T16:00+01:00",
+   "youtube_id": "3fCVY3WMmJA"
   }
  ],
  "playlists": {
@@ -881,7 +882,7 @@
    "file": "shorts3d/short-merry-christmas.mp4",
    "title": "Merry Christmas! 🎄 Sing with Bubbly #shorts",
    "description": "Snow, bells and a Christmas tree with Bubbly the duck! 🦆 Full song on the Bubbly Ducks channel.\n\n#shorts #christmassong #kidssongs #toddlers #christmas",
-   "status": "ready",
+   "status": "scheduled",
    "tags": [
     "shorts",
     "christmas song",
@@ -890,7 +891,8 @@
     "bubbly ducks",
     "3d cartoon for kids"
    ],
-   "publish_at": "2026-12-14T19:30+01:00"
+   "publish_at": "2026-12-14T19:30+01:00",
+   "youtube_id": "IQtUVCdgTJY"
   }
  ]
 }
