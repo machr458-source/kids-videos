@@ -1028,6 +1028,30 @@
    "qa": "round 1 c2 Whisper (only 'goodnight' spelling), medium.en clean, karaoke 7 lines added by hand, calm pose, visual OK",
    "youtube_id": "6QRSS91-s7A",
    "publish_at": "2026-12-14"
+  },
+  {
+   "slug": "on-the-farm",
+   "file": "videos3d/on-the-farm.mp4",
+   "thumb": "thumbs3d/on-the-farm.jpg",
+   "status": "ready",
+   "title": "On the Farm | Farm Animals Song for Toddlers | Cow, Pig, Sheep, Dog | Bubbly Ducks",
+   "description": "Come and see the farm with Bubbly the duck! 🐄🐷🐑🐶 Meet the big white cow, the little pink pig, the soft white sheep and the happy brown dog, and learn what they say: moo, oink, baa, woof! A fun animal-sounds song for babies and toddlers (ages 1–3).\n\nLyrics:\nOn the farm, on the farm,\nCome and see the farm!\nOn the farm, on the farm,\nHello, farm!\n\nHere is the cow,\nThe big white cow.\nThe cow says moo,\nMoo, moo, moo!\n\nOn the farm, on the farm,\nCome and see the farm!\nOn the farm, on the farm,\nHello, farm!\n\nHere is the pig,\nThe little pink pig.\nThe pig says oink,\nOink, oink, oink!\n\nOn the farm, on the farm,\nCome and see the farm!\nOn the farm, on the farm,\nHello, farm!\n\nHere is the sheep,\nThe soft white sheep.\nThe sheep says baa,\nBaa, baa, baa!\n\nOn the farm, on the farm,\nCome and see the farm!\nOn the farm, on the farm,\nHello, farm!\n\nHere is the dog,\nThe happy brown dog.\nThe dog says woof,\nWoof, woof, woof!\n\nOn the farm, on the farm,\nCome and see the farm!\nOn the farm, on the farm,\nHello, farm!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+   "tags": [
+    "farm animals song",
+    "animal sounds song",
+    "on the farm",
+    "farm animals for kids",
+    "cow says moo",
+    "animal sounds for toddlers",
+    "kids songs",
+    "toddler songs",
+    "nursery rhymes",
+    "baby songs",
+    "bubbly ducks",
+    "3d cartoon for kids"
+   ],
+   "playlist": "Songs & Rhymes",
+   "qa": "original song (Old MacDonald attempts failed QA twice); round 1 c6 Whisper ok (baa/bah spelling only), medium.en clean, karaoke 8 lines added, visual OK (barn, fence, cow, pig, sheep, dog)"
   }
  ],
  "playlists": {
@@ -1350,6 +1374,22 @@
    ],
    "youtube_id": "KbdFFMjShag",
    "publish_at": "2026-12-18T19:30+01:00"
+  },
+  {
+   "slug": "short-farm-pig",
+   "file": "shorts3d/short-farm-pig.mp4",
+   "title": "The pig says oink! 🐷 On the farm with Bubbly #shorts",
+   "description": "Meet the little pink pig with Bubbly the duck! 🦆 Full song on the Bubbly Ducks channel.\n\n#shorts #animalsounds #kidssongs #toddlers",
+   "status": "ready",
+   "tags": [
+    "shorts",
+    "farm animals",
+    "animal sounds",
+    "kids songs",
+    "toddler songs",
+    "bubbly ducks",
+    "3d cartoon for kids"
+   ]
   }
  ]
 }
