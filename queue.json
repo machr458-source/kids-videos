@@ -877,7 +877,7 @@
    "slug": "my-happy-day",
    "file": "videos3d/my-happy-day.mp4",
    "thumb": "thumbs3d/my-happy-day.jpg",
-   "status": "ready",
+   "status": "public",
    "title": "My Happy Day | Daily Routine Song for Toddlers | Bubbly Ducks | Nursery Rhymes & Kids Songs",
    "description": "Good morning, sun! ☀️🦆 Spend a whole happy day with Bubbly the duck: wake up, brush teeth, eat breakfast, run outside, splash in the bath and go to bed.\nA gentle daily-routine song for babies and toddlers (ages 1–3) with simple words to sing along.\n\n0:00 Good morning\n0:34 Brush my teeth\n1:03 Eat my food\n1:32 Run outside\n2:02 In the bath\n2:30 Bedtime\n\nLyrics:\nGood morning, sun!\nGood morning, sun!\nWake up, wake up,\nThe day has begun!\n\nThis is my day,\nMy happy day!\nCome with me,\nAnd sing and play!\n\nBrush my teeth,\nBrush, brush, brush!\nBrush my teeth,\nBrush, brush, brush!\n\nThis is my day,\nMy happy day!\nCome with me,\nAnd sing and play!\n\nEat my food,\nYum, yum, yum!\nEat my food,\nYum, yum, yum!\n\nThis is my day,\nMy happy day!\nCome with me,\nAnd sing and play!\n\nRun outside,\nRun, run, run!\nRun outside,\nIn the sun!\n\nThis is my day,\nMy happy day!\nCome with me,\nAnd sing and play!\n\nIn the bath,\nSplash, splash, splash!\nIn the bath,\nSplash, splash, splash!\n\nThis is my day,\nMy happy day!\nCome with me,\nAnd sing and play!\n\nMoon is up,\nTime for bed.\nClose my eyes,\nSleepy head.\n\nGood night, my day,\nMy happy day!\nGood night, good night,\nGood night!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -896,7 +896,9 @@
     "3d cartoon for kids"
    ],
    "playlist": "Songs & Rhymes",
-   "qa": "ACE thinking mode, round 5 c10 Whisper 100% (154/154), 2nd listen base.en clean, karaoke 48/48 lines matched, visual OK (sun, breakfast, bed props)"
+   "qa": "ACE thinking mode, round 5 c10 Whisper 100% (154/154), 2nd listen base.en clean, karaoke 48/48 lines matched, visual OK (sun, breakfast, bed props)",
+   "youtube_id": "pv5CQh_hzoQ",
+   "publish_at": "2026-12-14"
   }
  ],
  "playlists": {
@@ -1066,7 +1068,7 @@
    "file": "shorts3d/short-my-happy-day.mp4",
    "title": "Yum, yum, yum! 🍎 Breakfast with Bubbly #shorts",
    "description": "Eat my food, yum, yum, yum! 🦆 Full 3-minute song 'My Happy Day' on the Bubbly Ducks channel.\n\n#shorts #kidssongs #toddlers #dailyroutine",
-   "status": "ready",
+   "status": "public",
    "tags": [
     "shorts",
     "kids songs",
@@ -1074,7 +1076,9 @@
     "daily routine",
     "bubbly ducks",
     "3d cartoon for kids"
-   ]
+   ],
+   "youtube_id": "Xbd4b7YoIgk",
+   "publish_at": "2026-12-14"
   }
  ]
 }
