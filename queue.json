@@ -1008,7 +1008,7 @@
    "slug": "sleep-little-one",
    "file": "videos3d/sleep-little-one.mp4",
    "thumb": "thumbs3d/sleep-little-one.jpg",
-   "status": "ready",
+   "status": "public",
    "title": "Sleep, Little One | Bedtime Lullaby for Babies & Toddlers | Bubbly Ducks",
    "description": "A soft, calm bedtime lullaby with Bubbly the duck 🌙🦆 The moon is up, the stars come out, and everyone goes to sleep. Gentle music box and piano for babies and toddlers (ages 0–3) at bedtime.\n\nLyrics:\nThe moon is up,\nSo round and bright.\nThe stars come out,\nTo say good night.\n\nSleep, sleep, little one,\nThe day is done.\nSleep, sleep, little one,\nGood night, my sweet one.\n\nThe birds are sleeping,\nIn the tree.\nThe fish are sleeping,\nIn the sea.\n\nSleep, sleep, little one,\nThe day is done.\nSleep, sleep, little one,\nGood night, my sweet one.\n\nThe little ducks,\nAre in their bed.\nThey close their eyes,\nAnd rest their head.\n\nSleep, sleep, little one,\nThe day is done.\nSleep, sleep, little one,\nGood night, my sweet one.\n\nClose your eyes,\nAnd dream so deep.\nClose your eyes,\nAnd go to sleep.\n\nSleep, sleep, little one,\nThe day is done.\nSleep, sleep, little one,\nGood night, my sweet one.\n\nGood night, good night,\nGood night, sleep tight.\n\nBubbly Ducks: simple, gentle songs for babies and toddlers. Sweet dreams!",
    "tags": [
@@ -1025,7 +1025,9 @@
     "3d cartoon for kids"
    ],
    "playlist": "Songs & Rhymes",
-   "qa": "round 1 c2 Whisper (only 'goodnight' spelling), medium.en clean, karaoke 7 lines added by hand, calm pose, visual OK"
+   "qa": "round 1 c2 Whisper (only 'goodnight' spelling), medium.en clean, karaoke 7 lines added by hand, calm pose, visual OK",
+   "youtube_id": "6QRSS91-s7A",
+   "publish_at": "2026-12-14"
   }
  ],
  "playlists": {
@@ -1337,7 +1339,7 @@
    "file": "shorts3d/short-lullaby.mp4",
    "title": "Close your eyes 🌙 Bedtime with Bubbly #shorts",
    "description": "A gentle lullaby with Bubbly the duck. 🦆 Full song on the Bubbly Ducks channel.\n\n#shorts #lullaby #bedtime #toddlers",
-   "status": "ready",
+   "status": "scheduled",
    "tags": [
     "shorts",
     "lullaby",
@@ -1345,7 +1347,9 @@
     "toddler songs",
     "bubbly ducks",
     "3d cartoon for kids"
-   ]
+   ],
+   "youtube_id": "KbdFFMjShag",
+   "publish_at": "2026-12-18T19:30+01:00"
   }
  ]
 }
