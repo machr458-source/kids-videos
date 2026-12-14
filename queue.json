@@ -977,6 +977,30 @@
    "qa": "round 4 c7 Whisper 100% (104/104), medium.en second listen OK (one 'swim like fish' article softened, rest clean; melodic 'woo' ad-libs in bridge), karaoke walk verse added by hand, visual OK (fish occlusion fixed)",
    "youtube_id": "wMfSEu862vQ",
    "publish_at": "2026-12-14"
+  },
+  {
+   "slug": "rain-rain-go-away",
+   "file": "videos3d/rain-rain-go-away.mp4",
+   "thumb": "thumbs3d/rain-rain-go-away.jpg",
+   "status": "ready",
+   "title": "Rain, Rain, Go Away | Rain Song for Toddlers | Bubbly Ducks | Nursery Rhymes & Kids Songs",
+   "description": "Rain, rain, go away! ☔🦆 Bubbly the duck opens a red umbrella, jumps in puddles and waits for the sun and a rainbow 🌈. The classic nursery rhyme with new easy verses for babies and toddlers (ages 1–3).\n\nLyrics:\nRain, rain, go away,\nCome again another day.\nLittle Bubbly wants to play,\nRain, rain, go away!\n\nDrop, drop, drop, drop,\nRain on my head!\nDrop, drop, drop, drop,\nRain is falling down!\n\nRain on the flowers,\nRain on the trees,\nRain on the grass,\nAnd rain on me!\n\nDrop, drop, drop, drop,\nRain on my head!\nDrop, drop, drop, drop,\nRain is falling down!\n\nOpen my umbrella,\nBig and red.\nOpen my umbrella,\nOver my head!\n\nDrop, drop, drop, drop,\nRain on my head!\nDrop, drop, drop, drop,\nRain is falling down!\n\nJump in the puddle,\nSplash, splash, splash!\nJump in the puddle,\nSplash, splash, splash!\n\nDrop, drop, drop, drop,\nRain on my head!\nDrop, drop, drop, drop,\nRain is falling down!\n\nHere comes the sun,\nHello, sun!\nSee the rainbow,\nLook, a rainbow!\n\nRain, rain, go away,\nCome again another day.\nLittle Bubbly wants to play,\nLet's go play!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+   "tags": [
+    "rain rain go away",
+    "rain song for kids",
+    "weather song",
+    "rainbow song",
+    "nursery rhymes",
+    "kids songs",
+    "toddler songs",
+    "baby songs",
+    "sing along",
+    "umbrella song",
+    "bubbly ducks",
+    "3d cartoon for kids"
+   ],
+   "playlist": "Songs & Rhymes",
+   "qa": "round 2 c3 Whisper 100% (151/151), medium.en clean, karaoke 1 line fixed, visual OK (rain, umbrella, puddle, rainbow)"
   }
  ],
  "playlists": {
@@ -1265,6 +1289,21 @@
    ],
    "youtube_id": "2b-QwkXJJAo",
    "publish_at": "2026-12-17T19:30+01:00"
+  },
+  {
+   "slug": "short-rain-splash",
+   "file": "shorts3d/short-rain-splash.mp4",
+   "title": "Splash, splash! ☔ Puddle jumping with Bubbly #shorts",
+   "description": "Jump in the puddle with Bubbly the duck! 🦆 Full song on the Bubbly Ducks channel.\n\n#shorts #nurseryrhymes #kidssongs #toddlers",
+   "status": "ready",
+   "tags": [
+    "shorts",
+    "rain rain go away",
+    "kids songs",
+    "toddler songs",
+    "bubbly ducks",
+    "3d cartoon for kids"
+   ]
   }
  ]
 }
