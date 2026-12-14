@@ -899,6 +899,30 @@
    "qa": "ACE thinking mode, round 5 c10 Whisper 100% (154/154), 2nd listen base.en clean, karaoke 48/48 lines matched, visual OK (sun, breakfast, bed props)",
    "youtube_id": "pv5CQh_hzoQ",
    "publish_at": "2026-12-14"
+  },
+  {
+   "slug": "compilation-learn-1",
+   "file": "parts/compilation-learn-1.mp4",
+   "thumb": "thumbs/compilation-learn-1.jpg",
+   "status": "ready",
+   "title": "Learn with Bubbly 27 Minutes | Colors, Numbers, Shapes, Animals & ABC for Toddlers | Bubbly Ducks",
+   "description": "27 minutes of gentle learning with Bubbly the duck! 🦆📚 Colors, counting, shapes, animal sounds, fruits, opposites, vehicles and the whole ABC for babies and toddlers (ages 1–3). Clear, simple English words.\n\n0:00 Colors with Animals\n1:54 Count to 10\n3:51 Shapes\n6:03 Animal Sounds on the Farm\n8:36 Fruits and Colors\n10:33 Big and Small\n12:18 Ocean Animals\n14:08 Find the Color\n16:01 Ten Little Ducks\n17:49 Wild Animals\n19:25 Vehicles\n21:09 ABC A to M\n24:02 ABC N to Z\n\nBubbly Ducks: simple, catchy videos for babies and toddlers. New videos every day!",
+   "tags": [
+    "toddler learning video",
+    "learn colors",
+    "learn numbers",
+    "learn shapes",
+    "abc for toddlers",
+    "animal sounds",
+    "first words",
+    "baby learning video",
+    "preschool learning",
+    "educational videos for toddlers",
+    "bubbly ducks",
+    "30 minutes kids videos"
+   ],
+   "playlist": "Learn & Play",
+   "qa": "compilation of 13 2D videos that passed final Whisper check on Dec 11"
   }
  ],
  "playlists": {
