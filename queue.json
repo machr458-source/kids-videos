@@ -1080,6 +1080,31 @@
    "qa": "compilation of 13 QA-passed 3D songs, audio unified 48k, joins decode-checked",
    "youtube_id": "Z9X47QhLA7A",
    "publish_at": "2026-12-14"
+  },
+  {
+   "slug": "baa-baa-black-sheep",
+   "file": "videos3d/baa-baa-black-sheep.mp4",
+   "thumb": "thumbs3d/baa-baa-black-sheep.jpg",
+   "status": "ready",
+   "title": "Baa, Baa, Black Sheep | Learn Colors with Sheep | Bubbly Ducks | Nursery Rhymes & Kids Songs",
+   "description": "Baa, baa, black sheep, have you any wool? 🐑🦆 Sing the classic nursery rhyme with Bubbly the duck and meet a black, white, pink and blue sheep on the farm. Learn colors while you sing! For babies and toddlers (ages 1–3).\n\n0:00 Black sheep\n0:43 White sheep\n1:20 Pink sheep\n1:59 Blue sheep\n\nLyrics:\nBaa, baa, black sheep,\nHave you any wool?\nYes sir, yes sir,\nThree bags full!\nOne for the master,\nOne for the dame,\nAnd one for the little boy\nWho lives down the lane.\n\nBaa, baa, baa, baa,\nLittle sheep, hello!\nBaa, baa, baa, baa,\nWhat a lot of wool!\n\nBaa, baa, white sheep,\nHave you any wool?\nYes sir, yes sir,\nThree bags full!\nOne for the master,\nOne for the dame,\nAnd one for the little boy\nWho lives down the lane.\n\nBaa, baa, baa, baa,\nLittle sheep, hello!\nBaa, baa, baa, baa,\nWhat a lot of wool!\n\nBaa, baa, pink sheep,\nHave you any wool?\nYes sir, yes sir,\nThree bags full!\nOne for the master,\nOne for the dame,\nAnd one for the little boy\nWho lives down the lane.\n\nBaa, baa, baa, baa,\nLittle sheep, hello!\nBaa, baa, baa, baa,\nWhat a lot of wool!\n\nBaa, baa, blue sheep,\nHave you any wool?\nYes sir, yes sir,\nThree bags full!\nOne for the master,\nOne for the dame,\nAnd one for the little boy\nWho lives down the lane.\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+   "tags": [
+    "baa baa black sheep",
+    "nursery rhymes",
+    "learn colors",
+    "sheep song",
+    "kids songs",
+    "toddler songs",
+    "baby songs",
+    "sing along",
+    "classic nursery rhymes",
+    "farm song",
+    "bubbly ducks",
+    "3d cartoon for kids"
+   ],
+   "playlist": "Songs & Rhymes",
+   "qa": "round 1 c2 Whisper 100% (184/184), medium.en ok (one verse start 'baa baa' heard 'bye bye' in an edge window, other windows baa), karaoke ok, visual OK",
+   "publish_at": "2026-12-15T16:00+01:00"
   }
  ],
  "playlists": {
@@ -1420,6 +1445,23 @@
    ],
    "youtube_id": "HFENcrMjah0",
    "publish_at": "2026-12-19T10:00+01:00"
+  },
+  {
+   "slug": "short-baa-pink",
+   "file": "shorts3d/short-baa-pink.mp4",
+   "title": "Baa, baa, pink sheep! 🐑 Colors with Bubbly #shorts",
+   "description": "Meet the pink sheep with Bubbly the duck! 🦆 Full song on the Bubbly Ducks channel.\n\n#shorts #nurseryrhymes #kidssongs #toddlers",
+   "status": "ready",
+   "tags": [
+    "shorts",
+    "baa baa black sheep",
+    "nursery rhymes",
+    "kids songs",
+    "toddler songs",
+    "bubbly ducks",
+    "3d cartoon for kids"
+   ],
+   "publish_at": "2026-12-15T19:30+01:00"
   }
  ]
 }
