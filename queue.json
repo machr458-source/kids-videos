@@ -1085,7 +1085,7 @@
    "file": "shorts3d/short-brush-your-teeth.mp4",
    "title": "Brush, brush, brush! 🪥 Brush your teeth with Bubbly #shorts",
    "description": "Brush, brush, brush! 🪥 Brush your teeth with Bubbly\nFull song on the Bubbly Ducks channel! 🦆\n\n#shorts #kidssongs #toddlers #nurseryrhymes",
-   "status": "ready",
+   "status": "scheduled",
    "tags": [
     "shorts",
     "kids songs",
@@ -1095,14 +1095,15 @@
     "brush your teeth song",
     "toothbrush song"
    ],
-   "publish_at": "2026-12-15T10:00+01:00"
+   "publish_at": "2026-12-15T10:00+01:00",
+   "youtube_id": "nvCSNp2OoiY"
   },
   {
    "slug": "short-good-morning",
    "file": "shorts3d/short-good-morning.mp4",
    "title": "Good morning, sun! ☀️ Wake up with Bubbly #shorts",
    "description": "Good morning, sun! ☀️ Wake up with Bubbly\nFull song on the Bubbly Ducks channel! 🦆\n\n#shorts #kidssongs #toddlers #nurseryrhymes",
-   "status": "ready",
+   "status": "scheduled",
    "tags": [
     "shorts",
     "kids songs",
@@ -1112,14 +1113,15 @@
     "good morning song",
     "daily routine"
    ],
-   "publish_at": "2026-12-15T19:30+01:00"
+   "publish_at": "2026-12-15T19:30+01:00",
+   "youtube_id": "KA-F5Xny9Zw"
   },
   {
    "slug": "short-splash-bath",
    "file": "shorts3d/short-splash-bath.mp4",
    "title": "Splash and play! 🛁 Bath time with Bubbly #shorts",
    "description": "Splash and play! 🛁 Bath time with Bubbly\nFull song on the Bubbly Ducks channel! 🦆\n\n#shorts #kidssongs #toddlers #nurseryrhymes",
-   "status": "ready",
+   "status": "scheduled",
    "tags": [
     "shorts",
     "kids songs",
@@ -1129,14 +1131,15 @@
     "bath song",
     "bath time for kids"
    ],
-   "publish_at": "2026-12-16T10:00+01:00"
+   "publish_at": "2026-12-16T10:00+01:00",
+   "youtube_id": "1OVOWpolAsE"
   },
   {
    "slug": "short-bedtime",
    "file": "shorts3d/short-bedtime.mp4",
    "title": "Time for bed 🌙 Good night with Bubbly #shorts",
    "description": "Time for bed 🌙 Good night with Bubbly\nFull song on the Bubbly Ducks channel! 🦆\n\n#shorts #kidssongs #toddlers #nurseryrhymes",
-   "status": "ready",
+   "status": "scheduled",
    "tags": [
     "shorts",
     "kids songs",
@@ -1146,7 +1149,8 @@
     "bedtime song",
     "good night song"
    ],
-   "publish_at": "2026-12-16T19:30+01:00"
+   "publish_at": "2026-12-16T19:30+01:00",
+   "youtube_id": "9OdhoLyax-k"
   }
  ]
 }
