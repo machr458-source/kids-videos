@@ -956,7 +956,7 @@
    "slug": "lets-all-move",
    "file": "videos3d/lets-all-move.mp4",
    "thumb": "thumbs3d/lets-all-move.jpg",
-   "status": "ready",
+   "status": "public",
    "title": "Let's All Move! Animal Action Song | Jump, Fly, Swim, Walk | Bubbly Ducks | Kids Songs",
    "description": "Jump like a frog, fly like a bird, swim like a fish and walk like a duck! 🐸🐦🐟🦆 A bouncy action song with Bubbly the duck to get babies and toddlers (ages 1–3) moving.\n\nLyrics:\nJump like a frog,\nJump, jump, jump!\nJump like a frog,\nJump, jump, jump!\n\nLet's all move,\nMove with me!\nLet's all move,\nOne, two, three!\n\nFly like a bird,\nFly, fly, fly!\nFly like a bird,\nUp so high!\n\nLet's all move,\nMove with me!\nLet's all move,\nOne, two, three!\n\nSwim like a fish,\nSwim, swim, swim!\nSwim like a fish,\nSwim, swim, swim!\n\nLet's all move,\nMove with me!\nLet's all move,\nOne, two, three!\n\nWalk like a duck,\nWalk, walk, walk!\nWalk like a duck,\nWalk, walk, walk!\n\nLet's all move,\nMove with me!\nLet's all move,\nOne, two, three!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -974,7 +974,9 @@
     "3d cartoon for kids"
    ],
    "playlist": "Songs & Rhymes",
-   "qa": "round 4 c7 Whisper 100% (104/104), medium.en second listen OK (one 'swim like fish' article softened, rest clean; melodic 'woo' ad-libs in bridge), karaoke walk verse added by hand, visual OK (fish occlusion fixed)"
+   "qa": "round 4 c7 Whisper 100% (104/104), medium.en second listen OK (one 'swim like fish' article softened, rest clean; melodic 'woo' ad-libs in bridge), karaoke walk verse added by hand, visual OK (fish occlusion fixed)",
+   "youtube_id": "wMfSEu862vQ",
+   "publish_at": "2026-12-14"
   }
  ],
  "playlists": {
@@ -1252,7 +1254,7 @@
    "file": "shorts3d/short-lets-all-move.mp4",
    "title": "Jump like a frog! 🐸 Move with Bubbly #shorts",
    "description": "Jump, jump, jump with Bubbly the duck! 🦆 Full song on the Bubbly Ducks channel.\n\n#shorts #actionsongs #kidssongs #toddlers",
-   "status": "ready",
+   "status": "scheduled",
    "tags": [
     "shorts",
     "action song",
@@ -1260,7 +1262,9 @@
     "toddler songs",
     "bubbly ducks",
     "3d cartoon for kids"
-   ]
+   ],
+   "youtube_id": "2b-QwkXJJAo",
+   "publish_at": "2026-12-17T19:30+01:00"
   }
  ]
 }
