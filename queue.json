@@ -1059,7 +1059,7 @@
    "slug": "compilation-3d-2",
    "file": "parts/compilation-3d-2.mp4",
    "thumb": "thumbs3d/compilation-3d-2.jpg",
-   "status": "ready",
+   "status": "public",
    "title": "25 Minutes of Toddler Songs with Bubbly | Farm, Boat, Rain, Daily Routine & Lullaby | Bubbly Ducks",
    "description": "25 minutes of happy sing-along songs with Bubbly the duck! 🦆🎵 13 songs for babies and toddlers (ages 1–3): a whole happy day, farm animals, rowing a boat, rain and a rainbow, action songs, brushing teeth, colors and counting, ending with a calm bedtime lullaby.\n\n0:00 My Happy Day\n3:04 On the Farm\n5:30 Row, Row, Row Your Boat\n7:50 Rain, Rain, Go Away\n10:20 Let's All Move!\n12:15 Clap Your Hands\n13:40 Brush Your Teeth\n15:05 Yummy Veggies\n16:20 Count the Ducks\n17:45 Learn Colors\n19:05 Bath Time\n20:40 Twinkle Twinkle Little Star\n22:00 Sleep, Little One (lullaby)\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1077,7 +1077,9 @@
     "3d cartoon for kids"
    ],
    "playlist": "Songs & Rhymes",
-   "qa": "compilation of 13 QA-passed 3D songs, audio unified 48k, joins decode-checked"
+   "qa": "compilation of 13 QA-passed 3D songs, audio unified 48k, joins decode-checked",
+   "youtube_id": "Z9X47QhLA7A",
+   "publish_at": "2026-12-14"
   }
  ],
  "playlists": {
