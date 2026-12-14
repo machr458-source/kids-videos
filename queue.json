@@ -847,7 +847,7 @@
    "slug": "compilation-3d-1",
    "file": "parts/compilation-3d-1.mp4",
    "thumb": "thumbs3d/compilation-3d-1.jpg",
-   "status": "ready",
+   "status": "public",
    "title": "10 Minutes of Toddler Songs with Bubbly | Bath, Colors, Counting & More | Bubbly Ducks",
    "description": "Sing along with Bubbly the duck for 10 minutes! 🦆🎵 Seven happy songs for babies and toddlers: bath time, veggies, counting, colors, brushing teeth, clapping and a calm Twinkle Twinkle to finish.\n\n0:00 Bath Time\n1:35 Yummy Veggies\n2:50 Count the Ducks\n4:15 Learn Colors\n5:35 Brush Your Teeth\n7:00 Clap Your Hands\n8:25 Twinkle Twinkle Little Star\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -869,7 +869,9 @@
    "parts": [
     "parts/compilation-3d-1.mp4.part00",
     "parts/compilation-3d-1.mp4.part01"
-   ]
+   ],
+   "youtube_id": "7fU09slsBSI",
+   "publish_at": "2026-12-14"
   }
  ],
  "playlists": {
