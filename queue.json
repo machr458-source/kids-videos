@@ -1085,7 +1085,7 @@
    "slug": "baa-baa-black-sheep",
    "file": "videos3d/baa-baa-black-sheep.mp4",
    "thumb": "thumbs3d/baa-baa-black-sheep.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Baa, Baa, Black Sheep | Learn Colors with Sheep | Bubbly Ducks | Nursery Rhymes & Kids Songs",
    "description": "Baa, baa, black sheep, have you any wool? 🐑🦆 Sing the classic nursery rhyme with Bubbly the duck and meet a black, white, pink and blue sheep on the farm. Learn colors while you sing! For babies and toddlers (ages 1–3).\n\n0:00 Black sheep\n0:26 White sheep\n0:52 Pink sheep\n1:18 Blue sheep\n\nLyrics:\nBaa, baa, black sheep,\nHave you any wool?\nYes sir, yes sir,\nThree bags full!\nOne for the mummy,\nOne for the daddy,\nAnd one for the little boy\nWho lives down the lane.\n\nBaa, baa, white sheep,\nHave you any wool?\nYes sir, yes sir,\nThree bags full!\nOne for the mummy,\nOne for the daddy,\nAnd one for the little boy\nWho lives down the lane.\n\nBaa, baa, pink sheep,\nHave you any wool?\nYes sir, yes sir,\nThree bags full!\nOne for the mummy,\nOne for the daddy,\nAnd one for the little boy\nWho lives down the lane.\n\nBaa, baa, blue sheep,\nHave you any wool?\nYes sir, yes sir,\nThree bags full!\nOne for the mummy,\nOne for the daddy,\nAnd one for the little boy\nWho lives down the lane.\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1104,7 +1104,8 @@
    ],
    "playlist": "Songs & Rhymes",
    "qa": "v2 15.12: same voice (ref My Happy Day). Whisper small PASS 100%, medium 2nd listen + shifted windows OK (outro instrumental). Karaoke: global forced alignment + onset gate PASS, coverage PASS. Visual contact sheet OK, -13.4 LUFS.",
-   "publish_at": "2026-12-15T16:00+01:00"
+   "publish_at": "2026-12-15T16:00+01:00",
+   "youtube_id": "ERAt8_vJX-A"
   }
  ],
  "playlists": {
@@ -1451,7 +1452,7 @@
    "file": "shorts3d/short-baa-pink.mp4",
    "title": "Baa, baa, pink sheep! 🐑 Colors with Bubbly #shorts",
    "description": "Meet the pink sheep with Bubbly the duck! 🦆 Full song on the Bubbly Ducks channel.\n\n#shorts #nurseryrhymes #kidssongs #toddlers",
-   "status": "ready",
+   "status": "scheduled",
    "tags": [
     "shorts",
     "baa baa black sheep",
@@ -1461,7 +1462,8 @@
     "bubbly ducks",
     "3d cartoon for kids"
    ],
-   "publish_at": "2026-12-15T19:30+01:00"
+   "publish_at": "2026-12-15T19:30+01:00",
+   "youtube_id": "a-iHOpl8XVY"
   }
  ]
 }
