@@ -1480,7 +1480,7 @@
    "slug": "happy-new-year",
    "file": "videos3d/happy-new-year.mp4",
    "thumb": "thumbs3d/happy-new-year.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Happy New Year Song for Kids | Countdown 10 to 1 | Bubbly Ducks | Kids Songs",
    "description": "Happy New Year! 🎉🦆 Clap, jump, stomp and spin with Bubbly the duck, then count down together: ten, nine, eight… one! A happy New Year countdown song for babies and toddlers (ages 1–3).\n\nLyrics:\nHappy New Year, happy New Year,\nClap your hands, the New Year is here!\nHappy New Year, happy New Year,\nJump up high and give a cheer!\n\nCome with me, come with me,\nTen, nine, eight, seven, six,\nFive, four, three, two, one,\nHappy New Year, everyone!\n\nHappy New Year, happy New Year,\nStomp your feet, the New Year is here!\nHappy New Year, happy New Year,\nSpin around and give a cheer!\n\nCome with me, come with me,\nTen, nine, eight, seven, six,\nFive, four, three, two, one,\nHappy New Year, everyone!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1499,7 +1499,8 @@
    ],
    "playlist": "Christmas Songs",
    "qa": "same voice; qa_lyrics PASS 100% + medium relisten; 'Count with me' sung as 'Come with me' -> lyrics changed to match; fa_global+onset PASS; sheets OK; qa_sync PASS; intro 1.5s",
-   "publish_at": "2026-12-30T16:00+01:00"
+   "publish_at": "2026-12-30T16:00+01:00",
+   "youtube_id": "Q0th-6R4jf8"
   }
  ],
  "playlists": {
@@ -2042,7 +2043,7 @@
   {
    "slug": "short-ny",
    "file": "shorts3d/short-ny.mp4",
-   "status": "ready",
+   "status": "scheduled",
    "title": "10, 9, 8… Happy New Year! 🎉 #shorts #kidssongs",
    "description": "Count down to the New Year with Bubbly the duck! Full song on the Bubbly Ducks channel. 🦆🎉",
    "tags": [
@@ -2053,7 +2054,8 @@
     "bubbly ducks",
     "3d cartoon for kids"
    ],
-   "publish_at": "2026-12-30T16:30+01:00"
+   "publish_at": "2026-12-30T16:30+01:00",
+   "youtube_id": "lTOR6XaSCjc"
   }
  ]
 }
