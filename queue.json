@@ -1111,7 +1111,7 @@
    "slug": "mary-had-a-little-lamb",
    "file": "videos3d/mary-had-a-little-lamb.mp4",
    "thumb": "thumbs3d/mary-had-a-little-lamb.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Mary Had a Little Lamb | Nursery Rhymes for Toddlers | Bubbly Ducks | Kids Songs",
    "description": "Mary had a little lamb, its fleece was white as snow! 🐑🦆 Sing the classic nursery rhyme with Bubbly the duck and a little white lamb in the meadow. For babies and toddlers (ages 1–3).\n\nLyrics:\nMary had a little lamb,\nLittle lamb, little lamb.\nMary had a little lamb,\nIts fleece was white as snow.\n\nEverywhere that Mary went,\nMary went, Mary went,\nEverywhere that Mary went,\nThe lamb was sure to go.\n\nLittle lamb, little lamb,\nI love you so!\nLittle lamb, little lamb,\nWhite as snow!\n\nIt followed her to school one day,\nSchool one day, school one day.\nIt followed her to school one day,\nAnd made the children play.\n\nIt made the children laugh and sing,\nLaugh and sing, laugh and sing.\nIt made the children laugh and sing,\nTo see the lamb at school.\n\nLittle lamb, little lamb,\nI love you so!\nLittle lamb, little lamb,\nWhite as snow!\n\nMary had a little lamb,\nLittle lamb, little lamb.\nMary had a little lamb,\nIts fleece was white as snow.\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1130,7 +1130,8 @@
    ],
    "playlist": "Songs & Rhymes",
    "qa": "15.12 same voice; Whisper PASS + medium 2nd listen; global forced alignment + onset PASS (line 13 fixed); coverage PASS; visual OK; -13.4 LUFS",
-   "publish_at": "2026-12-17T16:00+01:00"
+   "publish_at": "2026-12-17T16:00+01:00",
+   "youtube_id": "KUVO2HVohLc"
   }
  ],
  "playlists": {
@@ -1493,7 +1494,7 @@
   {
    "slug": "short-mary",
    "file": "shorts3d/short-mary.mp4",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Little Lamb, I Love You So! 🐑 #shorts #nurseryrhymes",
    "description": "Sing along with Bubbly the duck! Full song: Mary Had a Little Lamb on the Bubbly Ducks channel. 🦆🐑",
    "tags": [
@@ -1505,7 +1506,8 @@
     "bubbly ducks",
     "3d cartoon for kids"
    ],
-   "publish_at": "2026-12-17T16:30+01:00"
+   "publish_at": "2026-12-17T16:30+01:00",
+   "youtube_id": "V7LaSat8TtE"
   }
  ]
 }
