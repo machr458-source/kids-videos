@@ -1369,6 +1369,33 @@
    "qa": "same voice; qa_lyrics PASS + medium relisten; chorus 3 spliced from chorus 4 and re-checked; fa_global+onset; sheets OK; qa_sync PASS 86%, median 0.18s; intro trimmed to 1.5s",
    "publish_at": "2026-12-23T16:00+01:00",
    "youtube_id": "ptfcThvL5Hw"
+  },
+  {
+   "slug": "dance-with-me",
+   "file": "videos3d/dance-with-me.mp4",
+   "thumb": "thumbs3d/dance-with-me.jpg",
+   "status": "ready",
+   "title": "Dance With Me! | Shake, Stomp, Clap, Jump & Spin | Bubbly Ducks | Kids Dance Song",
+   "description": "Get up and dance with Bubbly the duck! 🦆💃 Shake your wings, stomp your feet, clap your hands, jump up high and spin around! A fun action song for babies and toddlers (ages 1–3) – perfect for moving, dancing and burning energy.\n\nLyrics:\nShake, shake, shake your wings,\nShake your wings with me!\nShake, shake, shake your wings,\nOne, two, three!\n\nDance, dance, dance with me,\nHappy as can be!\nDance, dance, dance with me,\nOne, two, three!\n\nStomp, stomp, stomp your feet,\nStomp your feet with me!\nStomp, stomp, stomp your feet,\nOne, two, three!\n\nDance, dance, dance with me,\nHappy as can be!\nDance, dance, dance with me,\nOne, two, three!\n\nClap, clap, clap your hands,\nClap your hands with me!\nClap, clap, clap your hands,\nOne, two, three!\n\nDance, dance, dance with me,\nHappy as can be!\nDance, dance, dance with me,\nOne, two, three!\n\nJump, jump, jump up high,\nJump up high with me!\nJump, jump, jump up high,\nOne, two, three!\n\nSpin, spin, spin around,\nSpin around with me!\nSpin, spin, spin around,\nOne, two, three!\n\nDance, dance, dance with me,\nHappy as can be!\nDance, dance, dance with me,\nOne, two, three!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+   "tags": [
+    "kids dance song",
+    "dance song for toddlers",
+    "action songs for kids",
+    "freeze dance",
+    "clap your hands",
+    "stomp your feet",
+    "movement songs",
+    "nursery rhymes",
+    "kids songs",
+    "toddler songs",
+    "baby songs",
+    "bubbly ducks",
+    "3d cartoon for kids",
+    "party songs for kids"
+   ],
+   "playlist": "Dance & Action Songs",
+   "qa": "same voice; qa_lyrics PASS 100% + medium relisten (break 23-31s instrumental confirmed); fa_global + onset gate PASS; sheets OK; qa_sync PASS median 0.21s; intro trimmed to 1.5s",
+   "publish_at": "2026-12-26T16:00+01:00"
   }
  ],
  "playlists": {
@@ -1853,6 +1880,23 @@
    ],
    "publish_at": "2026-12-23T16:30+01:00",
    "youtube_id": "V0DZ557BVFs"
+  },
+  {
+   "slug": "short-dance",
+   "file": "shorts3d/short-dance.mp4",
+   "status": "ready",
+   "title": "Dance, Dance, Dance With Me! 💃 #shorts #kidsdance",
+   "description": "Shake your wings with Bubbly the duck! Full song on the Bubbly Ducks channel. 🦆🎶",
+   "tags": [
+    "shorts",
+    "kids dance",
+    "dance song",
+    "action song",
+    "nursery rhymes",
+    "bubbly ducks",
+    "3d cartoon for kids"
+   ],
+   "publish_at": "2026-12-26T16:30+01:00"
   }
  ]
 }
