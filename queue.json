@@ -1454,7 +1454,7 @@
    "slug": "old-macdonald",
    "file": "videos3d/old-macdonald.mp4",
    "thumb": "thumbs3d/old-macdonald.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Old MacDonald Had a Farm | Animal Sounds for Kids | Bubbly Ducks | Nursery Rhymes & Kids Songs",
    "description": "Old MacDonald had a farm, E-I-E-I-O! 🐄🐷🐱🦆 Visit the farm with Bubbly the duck and learn animal sounds: the cow says moo, the pig says oink and the cat says meow. A classic nursery rhyme for babies and toddlers (ages 1–3).\n\nLyrics:\nOld MacDonald had a farm,\nE-I-E-I-O!\nAnd on that farm he had a cow,\nE-I-E-I-O!\nWith a moo moo here, and a moo moo there,\nOld MacDonald had a farm,\nE-I-E-I-O!\n\nOld MacDonald had a farm,\nE-I-E-I-O!\nAnd on that farm he had a pig,\nE-I-E-I-O!\nWith a oink oink here, and a oink oink there,\nOld MacDonald had a farm,\nE-I-E-I-O!\n\nOld MacDonald had a farm,\nE-I-E-I-O!\nAnd on that farm he had a cat,\nE-I-E-I-O!\nWith a meow meow here, and a meow meow there,\nOld MacDonald had a farm,\nE-I-E-I-O!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1473,7 +1473,8 @@
    ],
    "playlist": "Songs & Rhymes",
    "qa": "same voice; round 4 (3 animals, split E-I-E-I-O lines) qa_lyrics PASS 100% + medium relisten; small.en end repeats = hallucination over outro, trimmed 80s; fa_global+onset PASS; sheets OK; qa_sync PASS; intro 1.5s",
-   "publish_at": "2026-12-29T16:00+01:00"
+   "publish_at": "2026-12-29T16:00+01:00",
+   "youtube_id": "1nnCSHUv2cE"
   }
  ],
  "playlists": {
@@ -1998,7 +1999,7 @@
   {
    "slug": "short-md",
    "file": "shorts3d/short-md.mp4",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Old MacDonald Had a Farm! 🐄 #shorts #nurseryrhymes",
    "description": "Moo moo here, moo moo there! Sing with Bubbly the duck. Full song on the Bubbly Ducks channel. 🦆🐄",
    "tags": [
@@ -2010,7 +2011,8 @@
     "bubbly ducks",
     "3d cartoon for kids"
    ],
-   "publish_at": "2026-12-29T16:30+01:00"
+   "publish_at": "2026-12-29T16:30+01:00",
+   "youtube_id": "SolVvg2ck4s"
   }
  ]
 }
