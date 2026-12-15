@@ -1315,6 +1315,33 @@
    "qa": "same voice ref; qa_lyrics PASS + medium.en relisten; fa_global + onset gate (4 lines fixed); qa_video sheets OK; qa_sync PASS 74% words, median 0.18s",
    "publish_at": "2026-12-24T16:00+01:00",
    "youtube_id": "BuZZQn_riK0"
+  },
+  {
+   "slug": "party-mix-1",
+   "file": "parts/party-mix-1.mp4",
+   "thumb": "thumbs3d/party-mix-1.jpg",
+   "status": "ready",
+   "title": "1 Hour Nursery Rhymes & Kids Songs | Itsy Bitsy Spider, Baa Baa Black Sheep & more | Bubbly Ducks",
+   "description": "One hour of happy sing-along songs with Bubbly the duck! 🦆🎶 Itsy Bitsy Spider, Baa Baa Black Sheep, Row Row Row Your Boat, Mary Had a Little Lamb, Hey Diddle Diddle and many more – simple, catchy songs for babies and toddlers (ages 1–3).\n\nSongs:\n0:00 My Happy Day\n3:04 Itsy Bitsy Spider\n5:34 Baa Baa Black Sheep\n7:22 On the Farm\n9:48 Clap Your Hands\n11:13 Row, Row, Row Your Boat\n13:33 Mary Had a Little Lamb\n16:13 Count the Ducks\n17:38 Hey Diddle Diddle\n19:28 Let's All Move\n21:23 Learn Colors\n22:43 Rain, Rain, Go Away\n25:13 Bath Time\n26:48 Yummy Veggies\n28:03 Brush Your Teeth\n29:28 On the Farm\n31:54 Hey Diddle Diddle\n33:44 Clap Your Hands\n35:09 Mary Had a Little Lamb\n37:49 Let's All Move\n39:44 My Happy Day\n42:48 Rain, Rain, Go Away\n45:18 Count the Ducks\n46:43 Row, Row, Row Your Boat\n49:03 Itsy Bitsy Spider\n51:33 Learn Colors\n52:53 Baa Baa Black Sheep\n54:41 Yummy Veggies\n55:56 Bath Time\n57:31 Brush Your Teeth\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+   "tags": [
+    "nursery rhymes",
+    "kids songs",
+    "1 hour nursery rhymes",
+    "baby songs",
+    "toddler songs",
+    "itsy bitsy spider",
+    "baa baa black sheep",
+    "row row row your boat",
+    "mary had a little lamb",
+    "sing along songs",
+    "songs for babies",
+    "bubbly ducks",
+    "3d cartoon for kids",
+    "nursery rhymes compilation"
+   ],
+   "playlist": "Songs & Rhymes",
+   "qa": "copy-concat of QA-passed 3D songs, audio unified 48k, join frames checked, -13.4 LUFS",
+   "publish_at": "2026-12-25T16:00+01:00"
   }
  ],
  "playlists": {
