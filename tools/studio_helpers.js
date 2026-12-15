@@ -4,7 +4,7 @@
 const sleep = ms => new Promise(r => setTimeout(r, ms)); window.__sleep = sleep;
 const RAW = "https://raw.githubusercontent.com/machr458-source/kids-videos/main/";
 const btn = re => [...document.querySelectorAll('ytcp-button, button')].find(b => b.offsetParent && re.test((b.innerText || '').trim()));
-window.__prep = async path => { const r = await fetch(RAW + path + "?x=" + Date.now()); const b = await r.blob(); window.__vf = new File([b], path.split('/').pop(), {type: "video/mp4"}); return [r.status, b.size]; };
+window.__prep = async path => { let b; if (path.startsWith('parts/')) { const bl = []; for (let i = 0; i < 99; i++) { const r = await fetch(RAW + path + '.part' + String(i).padStart(2, '0') + '?x=' + Date.now()); if (r.status !== 200) break; bl.push(await r.blob()); window.__pp = i; } b = new Blob(bl, {type: 'video/mp4'}); } else { const r = await fetch(RAW + path + "?x=" + Date.now()); b = await r.blob(); } window.__vf = new File([b], path.split('/').pop(), {type: "video/mp4"}); return [200, b.size]; };
 if (!window.__origClick) window.__origClick = HTMLInputElement.prototype.click;
 HTMLInputElement.prototype.click = function () {
   if (this.type === 'file' && window.__vf && !(this.accept || '').startsWith('image')) { const dt = new DataTransfer(); dt.items.add(window.__vf); this.files = dt.files; window.__vf = null; this.dispatchEvent(new Event('change', {bubbles: true})); return; }
