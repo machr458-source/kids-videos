@@ -1506,7 +1506,7 @@
    "slug": "are-you-sleeping",
    "file": "videos3d/are-you-sleeping.mp4",
    "thumb": "thumbs3d/are-you-sleeping.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Are You Sleeping? | Morning Song for Kids | Bubbly Ducks | Nursery Rhymes & Kids Songs",
    "description": "Are you sleeping, little Bubbly? 🔔☀️🦆 The morning bells are ringing – ding, dong, ding! Wake up with Bubbly the duck, the cow and the cat, and say good morning to the sun. A gentle version of the classic Frère Jacques for babies and toddlers (ages 1–3).\n\nLyrics:\nAre you sleeping, are you sleeping,\nLittle Bubbly, little Bubbly?\nMorning bells are ringing, morning bells are ringing,\nDing, dong, ding! Ding, dong, ding!\n\nAre you sleeping, are you sleeping,\nLittle cow, little cow?\nMorning bells are ringing, morning bells are ringing,\nDing, dong, ding! Ding, dong, ding!\n\nAre you sleeping, are you sleeping,\nLittle cat, little cat?\nMorning bells are ringing, morning bells are ringing,\nDing, dong, ding! Ding, dong, ding!\n\nWake up, wake up! Wake up, wake up!\nGood morning, sun! Good morning, sun!\nMorning bells are ringing, morning bells are ringing,\nDing, dong, ding! Ding, dong, ding!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1525,7 +1525,8 @@
    ],
    "playlist": "Songs & Rhymes",
    "qa": "same voice; round 5 g1 PASS 100%; 'Morning bells are ringing' unclear in v1/v3/v4 -> spliced clean v2 line (exact 24.0 s verse period, 60 ms crossfades), re-checked medium+small in 4 windows each; pig->'pink' and Bubbly Duck->'tuck' fixed by lyric change; fa_global + manual line-0 start; onset ok (first word); sheets OK; qa_sync PASS; intro 1.5s",
-   "publish_at": "2026-12-31T16:00+01:00"
+   "publish_at": "2026-12-31T16:00+01:00",
+   "youtube_id": "Tka70p_elV8"
   }
  ],
  "playlists": {
@@ -2085,7 +2086,7 @@
   {
    "slug": "short-sl",
    "file": "shorts3d/short-sl.mp4",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Are You Sleeping, Little Bubbly? 🔔 #shorts #nurseryrhymes",
    "description": "Ding, dong, ding! Wake up with Bubbly the duck. Full song on the Bubbly Ducks channel. 🦆☀️",
    "tags": [
@@ -2097,7 +2098,8 @@
     "bubbly ducks",
     "3d cartoon for kids"
    ],
-   "publish_at": "2026-12-31T16:30+01:00"
+   "publish_at": "2026-12-31T16:30+01:00",
+   "youtube_id": "lmS6AaRaqqk"
   }
  ]
 }
