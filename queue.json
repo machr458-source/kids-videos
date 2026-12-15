@@ -1293,7 +1293,7 @@
    "slug": "close-your-eyes",
    "file": "videos3d/close-your-eyes.mp4",
    "thumb": "thumbs3d/close-your-eyes.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Close Your Eyes | Lullaby for Babies | Bubbly Ducks | Nursery Rhymes & Kids Songs",
    "description": "A soft, gentle bedtime song with sleepy Bubbly the duck. 🌙⭐🦆 The moon is up, the stars are bright – snuggle up and say good night! A calm lullaby for babies and toddlers (ages 1–3).\n\nLyrics:\nClose your eyes, little one,\nThe day is done, the day is done.\nThe moon is up, the stars are bright,\nGood night, good night.\n\nSnuggle up, all soft and warm,\nSafe and sound, safe and sound.\nThe moon is up, the stars are bright,\nGood night, good night.\n\nLittle duck is sleeping too,\nSleeping too, sleeping too.\nThe moon is up, the stars are bright,\nGood night, good night.\n\nClose your eyes, little one,\nThe day is done, the day is done.\nSweet dreams, my little one,\nGood night, good night.\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1313,7 +1313,8 @@
    ],
    "playlist": "Songs & Rhymes",
    "qa": "same voice ref; qa_lyrics PASS + medium.en relisten; fa_global + onset gate (4 lines fixed); qa_video sheets OK; qa_sync PASS 74% words, median 0.18s",
-   "publish_at": "2026-12-24T16:00+01:00"
+   "publish_at": "2026-12-24T16:00+01:00",
+   "youtube_id": "BuZZQn_riK0"
   }
  ],
  "playlists": {
@@ -1766,7 +1767,7 @@
   {
    "slug": "short-close",
    "file": "shorts3d/short-close.mp4",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Close Your Eyes, Little One 🌙 #shorts #lullaby",
    "description": "Sleepy Bubbly sings a gentle lullaby. Full song on the Bubbly Ducks channel. 🦆⭐",
    "tags": [
@@ -1778,7 +1779,8 @@
     "bubbly ducks",
     "3d cartoon for kids"
    ],
-   "publish_at": "2026-12-24T16:30+01:00"
+   "publish_at": "2026-12-24T16:30+01:00",
+   "youtube_id": "hs0gr_7V320"
   }
  ]
 }
