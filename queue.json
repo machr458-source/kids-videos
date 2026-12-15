@@ -1342,6 +1342,31 @@
    "playlist": "Songs & Rhymes",
    "qa": "copy-concat of QA-passed 3D songs, audio unified 48k, join frames checked, -13.4 LUFS",
    "publish_at": "2026-12-25T16:00+01:00"
+  },
+  {
+   "slug": "little-snowflakes",
+   "file": "videos3d/little-snowflakes.mp4",
+   "thumb": "thumbs3d/little-snowflakes.jpg",
+   "status": "ready",
+   "title": "Little Snowflakes | Winter Song for Kids | Bubbly Ducks | Nursery Rhymes & Kids Songs",
+   "description": "Little snowflakes falling down! ❄️⛄🦆 Catch a snowflake and make a snowman with Bubbly the duck. A happy winter song for babies and toddlers (ages 1–3).\n\nLyrics:\nLittle snowflakes falling down,\nFalling down, falling down.\nLittle snowflakes falling down,\nSnowflakes everywhere!\n\nCatch a snowflake, one, two, three!\nCatch a snowflake, just like me!\n\nLittle snowflakes on my nose,\nOn my nose, on my nose.\nLittle snowflakes on my nose,\nSnowflakes everywhere!\n\nCatch a snowflake, one, two, three!\nCatch a snowflake, just like me!\n\nLittle snowflakes on the tree,\nOn the tree, on the tree.\nLittle snowflakes on the tree,\nSnowflakes everywhere!\n\nCatch a snowflake, one, two, three!\nCatch a snowflake, just like me!\n\nLittle snowflakes on the ground,\nOn the ground, on the ground.\nMake a snowman, big and round!\nSnowflakes everywhere!\n\nCatch a snowflake, one, two, three!\nCatch a snowflake, just like me!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+   "tags": [
+    "snowflakes song",
+    "winter song for kids",
+    "snow song",
+    "snowman song",
+    "christmas songs for kids",
+    "nursery rhymes",
+    "kids songs",
+    "toddler songs",
+    "baby songs",
+    "bubbly ducks",
+    "3d cartoon for kids",
+    "winter nursery rhymes"
+   ],
+   "playlist": "Christmas Songs",
+   "qa": "same voice; qa_lyrics PASS + medium relisten; chorus 3 spliced from chorus 4 and re-checked; fa_global+onset; sheets OK; qa_sync PASS 86%, median 0.18s; intro trimmed to 1.5s",
+   "publish_at": "2026-12-23T16:00+01:00"
   }
  ],
  "playlists": {
@@ -1808,6 +1833,23 @@
    ],
    "publish_at": "2026-12-24T16:30+01:00",
    "youtube_id": "hs0gr_7V320"
+  },
+  {
+   "slug": "short-snow",
+   "file": "shorts3d/short-snow.mp4",
+   "status": "ready",
+   "title": "Catch a Snowflake! ❄️ #shorts #kidssongs",
+   "description": "Catch a snowflake with Bubbly the duck! Full song on the Bubbly Ducks channel. ❄️🦆",
+   "tags": [
+    "shorts",
+    "snowflakes",
+    "winter song",
+    "kids songs",
+    "nursery rhymes",
+    "bubbly ducks",
+    "3d cartoon for kids"
+   ],
+   "publish_at": "2026-12-23T16:30+01:00"
   }
  ]
 }
