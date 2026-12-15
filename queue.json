@@ -1449,6 +1449,31 @@
    "qa": "copy-concat of 3 QA-passed same-voice lullabies (rotated order, 33 songs), audio unified 48k, join frames checked, -13.5 LUFS",
    "publish_at": "2026-12-28T16:00+01:00",
    "youtube_id": "wnIXmjulj4o"
+  },
+  {
+   "slug": "old-macdonald",
+   "file": "videos3d/old-macdonald.mp4",
+   "thumb": "thumbs3d/old-macdonald.jpg",
+   "status": "ready",
+   "title": "Old MacDonald Had a Farm | Animal Sounds for Kids | Bubbly Ducks | Nursery Rhymes & Kids Songs",
+   "description": "Old MacDonald had a farm, E-I-E-I-O! 🐄🐷🐱🦆 Visit the farm with Bubbly the duck and learn animal sounds: the cow says moo, the pig says oink and the cat says meow. A classic nursery rhyme for babies and toddlers (ages 1–3).\n\nLyrics:\nOld MacDonald had a farm,\nE-I-E-I-O!\nAnd on that farm he had a cow,\nE-I-E-I-O!\nWith a moo moo here, and a moo moo there,\nOld MacDonald had a farm,\nE-I-E-I-O!\n\nOld MacDonald had a farm,\nE-I-E-I-O!\nAnd on that farm he had a pig,\nE-I-E-I-O!\nWith a oink oink here, and a oink oink there,\nOld MacDonald had a farm,\nE-I-E-I-O!\n\nOld MacDonald had a farm,\nE-I-E-I-O!\nAnd on that farm he had a cat,\nE-I-E-I-O!\nWith a meow meow here, and a meow meow there,\nOld MacDonald had a farm,\nE-I-E-I-O!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+   "tags": [
+    "old macdonald had a farm",
+    "old macdonald",
+    "animal sounds for kids",
+    "farm animals for kids",
+    "nursery rhymes",
+    "kids songs",
+    "toddler songs",
+    "baby songs",
+    "e i e i o",
+    "learn animals",
+    "bubbly ducks",
+    "3d cartoon for kids"
+   ],
+   "playlist": "Songs & Rhymes",
+   "qa": "same voice; round 4 (3 animals, split E-I-E-I-O lines) qa_lyrics PASS 100% + medium relisten; small.en end repeats = hallucination over outro, trimmed 80s; fa_global+onset PASS; sheets OK; qa_sync PASS; intro 1.5s",
+   "publish_at": "2026-12-29T16:00+01:00"
   }
  ],
  "playlists": {
@@ -1969,6 +1994,23 @@
    ],
    "publish_at": "2026-12-27T16:30+01:00",
    "youtube_id": "NuFG_2Hzc-8"
+  },
+  {
+   "slug": "short-md",
+   "file": "shorts3d/short-md.mp4",
+   "status": "ready",
+   "title": "Old MacDonald Had a Farm! 🐄 #shorts #nurseryrhymes",
+   "description": "Moo moo here, moo moo there! Sing with Bubbly the duck. Full song on the Bubbly Ducks channel. 🦆🐄",
+   "tags": [
+    "shorts",
+    "old macdonald",
+    "animal sounds",
+    "nursery rhymes",
+    "kids songs",
+    "bubbly ducks",
+    "3d cartoon for kids"
+   ],
+   "publish_at": "2026-12-29T16:30+01:00"
   }
  ]
 }
