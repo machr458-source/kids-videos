@@ -1236,6 +1236,31 @@
    "qa": "concat of QA-passed Twinkle lullaby + Hush Little Baby (same voice); copy-concat decode check OK",
    "publish_at": "2026-12-19T16:00+01:00",
    "youtube_id": "1UD7Oi2j6Pc"
+  },
+  {
+   "slug": "hey-diddle-diddle",
+   "file": "videos3d/hey-diddle-diddle.mp4",
+   "thumb": "thumbs3d/hey-diddle-diddle.jpg",
+   "status": "ready",
+   "title": "Hey Diddle Diddle | Nursery Rhymes for Toddlers | Bubbly Ducks | Kids Songs",
+   "description": "Hey diddle diddle, the cat and the fiddle, the cow jumped over the moon! 🐱🎻🐄🌙🦆 Sing the funny nursery rhyme with Bubbly the duck: the cat plays the fiddle, the cow jumps over the moon, the little dog laughs and the dish runs away with the spoon! For babies and toddlers (ages 1–3).\n\nLyrics:\nHey diddle diddle,\nThe cat and the fiddle,\nThe cow jumped over the moon.\nThe little dog laughed\nTo see such fun,\nAnd the dish ran away with the spoon!\n\nHey diddle diddle,\nThe cat and the fiddle,\nThe cow jumped over the moon.\nThe little dog laughed\nTo see such fun,\nAnd the dish ran away with the spoon!\n\nHey diddle diddle,\nThe cat and the fiddle,\nThe cow jumped over the moon.\nThe little dog laughed\nTo see such fun,\nAnd the dish ran away with the spoon!\n\nHey diddle diddle,\nThe cat and the fiddle,\nThe cow jumped over the moon.\nThe little dog laughed\nTo see such fun,\nAnd the dish ran away with the spoon!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+   "tags": [
+    "hey diddle diddle",
+    "nursery rhymes",
+    "kids songs",
+    "toddler songs",
+    "baby songs",
+    "cow jumped over the moon",
+    "sing along",
+    "classic nursery rhymes",
+    "bubbly ducks",
+    "3d cartoon for kids",
+    "animal songs",
+    "funny songs for kids"
+   ],
+   "playlist": "Songs & Rhymes",
+   "qa": "15.12 same voice; Whisper 100% + medium listen (shifted windows clean); FA global + onset PASS; coverage PASS; visual OK (cat+fiddle, cow jump, dish&spoon); -13.3 LUFS",
+   "publish_at": "2026-12-20T16:00+01:00"
   }
  ],
  "playlists": {
@@ -1666,6 +1691,23 @@
    ],
    "publish_at": "2026-12-22T16:30+01:00",
    "youtube_id": "M1-y7eIOPAE"
+  },
+  {
+   "slug": "short-diddle",
+   "file": "shorts3d/short-diddle.mp4",
+   "status": "ready",
+   "title": "The Cow Jumped Over the Moon! 🐄🌙 #shorts #nurseryrhymes",
+   "description": "Hey diddle diddle with Bubbly the duck! Full song on the Bubbly Ducks channel. 🦆🐱🎻",
+   "tags": [
+    "shorts",
+    "hey diddle diddle",
+    "nursery rhymes",
+    "kids songs",
+    "toddler songs",
+    "bubbly ducks",
+    "3d cartoon for kids"
+   ],
+   "publish_at": "2026-12-20T16:30+01:00"
   }
  ]
 }
