@@ -1158,6 +1158,31 @@
    "qa": "15.12 same voice; Whisper PASS 100% + medium 2nd listen; global FA + onset PASS; coverage PASS; visual OK (night relit); -13.5 LUFS",
    "publish_at": "2026-12-16T16:00+01:00",
    "youtube_id": "cDrJ0Cjg5BA"
+  },
+  {
+   "slug": "itsy-bitsy-spider",
+   "file": "videos3d/itsy-bitsy-spider.mp4",
+   "thumb": "thumbs3d/itsy-bitsy-spider.jpg",
+   "status": "ready",
+   "title": "Itsy Bitsy Spider | Nursery Rhymes for Toddlers | Bubbly Ducks | Kids Songs",
+   "description": "The itsy bitsy spider climbed up the water spout! 🕷️🌧️☀️🦆 Sing along with Bubbly the duck: the rain comes down, the sun comes out, and the little spider (and the great big spider!) climbs up again. Climb, climb, climb! Up, up, up! For babies and toddlers (ages 1–3).\n\nLyrics:\nThe itsy bitsy spider\nClimbed up the water spout.\nDown came the rain\nAnd washed the spider out.\nOut came the sun\nAnd dried up all the rain,\nAnd the itsy bitsy spider\nClimbed up the spout again.\n\nClimb, climb, climb,\nUp, up, up!\nClimb, climb, climb,\nUp, up, up!\n\nThe great big spider\nClimbed up the water spout.\nDown came the rain\nAnd washed the spider out.\nOut came the sun\nAnd dried up all the rain,\nAnd the great big spider\nClimbed up the spout again.\n\nClimb, climb, climb,\nUp, up, up!\nClimb, climb, climb,\nUp, up, up!\n\nThe itsy bitsy spider\nClimbed up the water spout.\nDown came the rain\nAnd washed the spider out.\nOut came the sun\nAnd dried up all the rain,\nAnd the itsy bitsy spider\nClimbed up the spout again.\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+   "tags": [
+    "itsy bitsy spider",
+    "incy wincy spider",
+    "nursery rhymes",
+    "kids songs",
+    "toddler songs",
+    "baby songs",
+    "spider song",
+    "sing along",
+    "classic nursery rhymes",
+    "bubbly ducks",
+    "3d cartoon for kids",
+    "rain song"
+   ],
+   "playlist": "Songs & Rhymes",
+   "qa": "15.12 same voice; Whisper PASS 100% + medium listen; FA global + onset PASS (+2 chorus lines added); coverage gate; visual OK, big spider in verse 2; -13.4 LUFS",
+   "publish_at": "2026-12-18T16:00+01:00"
   }
  ],
  "playlists": {
@@ -1552,6 +1577,23 @@
    ],
    "publish_at": "2026-12-16T16:30+01:00",
    "youtube_id": "-cScouyg3PQ"
+  },
+  {
+   "slug": "short-spider",
+   "file": "shorts3d/short-spider.mp4",
+   "status": "ready",
+   "title": "Climb, Climb, Up, Up, Up! 🕷️ #shorts #nurseryrhymes",
+   "description": "Climb up with the itsy bitsy spider and Bubbly the duck! Full song: Itsy Bitsy Spider on the Bubbly Ducks channel. 🦆🕷️",
+   "tags": [
+    "shorts",
+    "itsy bitsy spider",
+    "nursery rhymes",
+    "kids songs",
+    "toddler songs",
+    "bubbly ducks",
+    "3d cartoon for kids"
+   ],
+   "publish_at": "2026-12-18T16:30+01:00"
   }
  ]
 }
