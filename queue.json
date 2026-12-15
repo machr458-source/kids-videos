@@ -1241,7 +1241,7 @@
    "slug": "hey-diddle-diddle",
    "file": "videos3d/hey-diddle-diddle.mp4",
    "thumb": "thumbs3d/hey-diddle-diddle.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Hey Diddle Diddle | Nursery Rhymes for Toddlers | Bubbly Ducks | Kids Songs",
    "description": "Hey diddle diddle, the cat and the fiddle, the cow jumped over the moon! 🐱🎻🐄🌙🦆 Sing the funny nursery rhyme with Bubbly the duck: the cat plays the fiddle, the cow jumps over the moon, the little dog laughs and the dish runs away with the spoon! For babies and toddlers (ages 1–3).\n\nLyrics:\nHey diddle diddle,\nThe cat and the fiddle,\nThe cow jumped over the moon.\nThe little dog laughed\nTo see such fun,\nAnd the dish ran away with the spoon!\n\nHey diddle diddle,\nThe cat and the fiddle,\nThe cow jumped over the moon.\nThe little dog laughed\nTo see such fun,\nAnd the dish ran away with the spoon!\n\nHey diddle diddle,\nThe cat and the fiddle,\nThe cow jumped over the moon.\nThe little dog laughed\nTo see such fun,\nAnd the dish ran away with the spoon!\n\nHey diddle diddle,\nThe cat and the fiddle,\nThe cow jumped over the moon.\nThe little dog laughed\nTo see such fun,\nAnd the dish ran away with the spoon!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1260,7 +1260,8 @@
    ],
    "playlist": "Songs & Rhymes",
    "qa": "15.12 same voice; Whisper 100% + medium listen (shifted windows clean); FA global + onset PASS; coverage PASS; visual OK (cat+fiddle, cow jump, dish&spoon); -13.3 LUFS",
-   "publish_at": "2026-12-20T16:00+01:00"
+   "publish_at": "2026-12-20T16:00+01:00",
+   "youtube_id": "LSDTZl3xUVc"
   }
  ],
  "playlists": {
@@ -1695,7 +1696,7 @@
   {
    "slug": "short-diddle",
    "file": "shorts3d/short-diddle.mp4",
-   "status": "ready",
+   "status": "scheduled",
    "title": "The Cow Jumped Over the Moon! 🐄🌙 #shorts #nurseryrhymes",
    "description": "Hey diddle diddle with Bubbly the duck! Full song on the Bubbly Ducks channel. 🦆🐱🎻",
    "tags": [
@@ -1707,7 +1708,8 @@
     "bubbly ducks",
     "3d cartoon for kids"
    ],
-   "publish_at": "2026-12-20T16:30+01:00"
+   "publish_at": "2026-12-20T16:30+01:00",
+   "youtube_id": "l4yqy5EIrCI"
   }
  ]
 }
