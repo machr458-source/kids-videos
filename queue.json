@@ -1423,6 +1423,31 @@
    "qa": "same voice; small.en flaky, medium relisten all 16 lines + tight re-check of stomp line 2; verse 5 'spin around' failed -> cut, 4 verses; fa_global+onset PASS; sheets OK; qa_sync PASS median 0.13s; intro 1.5s",
    "publish_at": "2026-12-27T16:00+01:00",
    "youtube_id": "_45_CSxDD4w"
+  },
+  {
+   "slug": "sleep-mix-1h",
+   "file": "parts/sleep-mix-1h.mp4",
+   "thumb": "thumbs3d/sleep-mix-1h.jpg",
+   "status": "ready",
+   "title": "1 Hour Lullabies for Babies to Go to Sleep | Twinkle Twinkle, Hush Little Baby | Bubbly Ducks",
+   "description": "One hour of calm, gentle lullabies with sleepy Bubbly the duck 🌙⭐🦆 Soft night scenes and slow, soothing songs to help babies and toddlers relax and fall asleep: Twinkle Twinkle Little Star, Close Your Eyes and Hush Little Baby.\n\nSongs (repeating):\n0:00 Twinkle Twinkle Little Star\n1:43 Close Your Eyes\n3:26 Hush Little Baby\n5:16 Close Your Eyes\n6:59 Hush Little Baby\n8:49 Twinkle Twinkle Little Star\n10:32 Hush Little Baby\n12:22 Twinkle Twinkle Little Star\n14:05 Close Your Eyes\n…\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+   "tags": [
+    "lullabies for babies",
+    "baby sleep music",
+    "1 hour lullaby",
+    "bedtime songs",
+    "sleep songs for kids",
+    "twinkle twinkle little star",
+    "hush little baby",
+    "lullaby",
+    "baby lullaby to go to sleep",
+    "calm music for babies",
+    "bubbly ducks",
+    "3d cartoon for kids"
+   ],
+   "playlist": "Bedtime & Lullabies",
+   "qa": "copy-concat of 3 QA-passed same-voice lullabies (rotated order, 33 songs), audio unified 48k, join frames checked, -13.5 LUFS",
+   "publish_at": "2026-12-28T16:00+01:00"
   }
  ],
  "playlists": {
