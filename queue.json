@@ -1137,7 +1137,7 @@
    "slug": "jingle-bells",
    "file": "videos3d/jingle-bells.mp4",
    "thumb": "thumbs3d/jingle-bells.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Jingle Bells | Christmas Songs for Kids | Bubbly Ducks | Nursery Rhymes & Kids Songs",
    "description": "Jingle bells, jingle bells, jingle all the way! 🎄🔔🦆 Sing the happy Christmas song with Bubbly the duck in the snow, by the Christmas tree with twinkling lights. Clap your hands and shake your bells! For babies and toddlers (ages 1–3).\n\nLyrics:\nJingle bells, jingle bells,\nJingle all the way!\nOh, what fun it is to ride\nIn a one-horse open sleigh, hey!\nJingle bells, jingle bells,\nJingle all the way!\nOh, what fun it is to ride\nIn a one-horse open sleigh!\n\nSnow is falling down,\nSoft and white and cold.\nBells are ringing in the town,\nRing, ring, ring!\n\nJingle bells, jingle bells,\nJingle all the way!\nOh, what fun it is to ride\nIn a one-horse open sleigh, hey!\nJingle bells, jingle bells,\nJingle all the way!\nOh, what fun it is to ride\nIn a one-horse open sleigh!\n\nHere is the Christmas tree,\nWith lights so bright.\nPresents for you and me,\nOn Christmas night!\n\nJingle bells, jingle bells,\nJingle all the way!\nOh, what fun it is to ride\nIn a one-horse open sleigh, hey!\nJingle bells, jingle bells,\nJingle all the way!\nOh, what fun it is to ride\nIn a one-horse open sleigh!\n\nClap your hands with me,\nClap, clap, clap!\nShake your bells with me,\nJingle, jingle, jingle!\n\nJingle bells, jingle bells,\nJingle all the way!\nOh, what fun it is to ride\nIn a one-horse open sleigh, hey!\nJingle bells, jingle bells,\nJingle all the way!\nOh, what fun it is to ride\nIn a one-horse open sleigh!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1156,7 +1156,8 @@
    ],
    "playlist": "Songs & Rhymes",
    "qa": "15.12 same voice; Whisper PASS 100% + medium 2nd listen; global FA + onset PASS; coverage PASS; visual OK (night relit); -13.5 LUFS",
-   "publish_at": "2026-12-16T16:00+01:00"
+   "publish_at": "2026-12-16T16:00+01:00",
+   "youtube_id": "cDrJ0Cjg5BA"
   }
  ],
  "playlists": {
@@ -1537,7 +1538,7 @@
   {
    "slug": "short-jingle",
    "file": "shorts3d/short-jingle.mp4",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Jingle Bells with Bubbly! 🔔🎄 #shorts #christmas",
    "description": "Jingle all the way with Bubbly the duck! Full song: Jingle Bells on the Bubbly Ducks channel. 🦆🎄",
    "tags": [
@@ -1549,7 +1550,8 @@
     "bubbly ducks",
     "3d cartoon for kids"
    ],
-   "publish_at": "2026-12-16T16:30+01:00"
+   "publish_at": "2026-12-16T16:30+01:00",
+   "youtube_id": "-cScouyg3PQ"
   }
  ]
 }
