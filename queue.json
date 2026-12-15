@@ -1184,6 +1184,31 @@
    "qa": "15.12 same voice; Whisper PASS 100% + medium listen; FA global + onset PASS (+2 chorus lines added); coverage gate; visual OK, big spider in verse 2; -13.4 LUFS",
    "publish_at": "2026-12-18T16:00+01:00",
    "youtube_id": "aqWAtwH1kQc"
+  },
+  {
+   "slug": "twinkle-twinkle-lullaby",
+   "file": "videos3d/twinkle-twinkle-little-star.mp4",
+   "thumb": "thumbs3d/twinkle-twinkle-little-star.jpg",
+   "status": "ready",
+   "title": "Twinkle Twinkle Little Star | Lullaby for Babies | Bubbly Ducks | Bedtime Songs",
+   "description": "Twinkle, twinkle, little star, how I wonder what you are! ⭐🌙🦆 A calm bedtime lullaby with Bubbly the duck under the night sky. Gentle music box and soft singing to help babies and toddlers (ages 1–3) relax and fall asleep.\n\nLyrics:\nTwinkle, twinkle, little star,\nHow I wonder what you are!\nUp above the world so high,\nLike a diamond in the sky.\nTwinkle, twinkle, little star,\nHow I wonder what you are!\n\nWhen the blazing sun is gone,\nWhen he nothing shines upon,\nThen you show your little light,\nTwinkle, twinkle, all the night.\nTwinkle, twinkle, little star,\nHow I wonder what you are!\n\nTwinkle, twinkle, little star,\nHow I wonder what you are!\nUp above the world so high,\nLike a diamond in the sky.\nTwinkle, twinkle, little star,\nHow I wonder what you are!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+   "tags": [
+    "twinkle twinkle little star",
+    "lullaby",
+    "lullabies for babies",
+    "bedtime songs",
+    "baby sleep music",
+    "nursery rhymes",
+    "kids songs",
+    "toddler songs",
+    "calm songs for kids",
+    "bubbly ducks",
+    "3d cartoon for kids",
+    "sleep songs"
+   ],
+   "playlist": "Songs & Rhymes",
+   "qa": "15.12 same voice; Whisper PASS 100% + medium listen; long instrumental cut 65-90s; FA global + onset PASS; coverage PASS; visual OK; -13.0 LUFS",
+   "publish_at": "2026-12-22T16:00+01:00"
   }
  ],
  "playlists": {
@@ -1596,6 +1621,23 @@
    ],
    "publish_at": "2026-12-18T16:30+01:00",
    "youtube_id": "KJf32d2m-PU"
+  },
+  {
+   "slug": "short-twinkle-lullaby",
+   "file": "shorts3d/short-twinkle-lullaby.mp4",
+   "status": "ready",
+   "title": "Twinkle, Twinkle, Little Star ⭐ #shorts #lullaby",
+   "description": "A calm bedtime moment with Bubbly the duck. Full lullaby on the Bubbly Ducks channel. 🦆🌙",
+   "tags": [
+    "shorts",
+    "twinkle twinkle little star",
+    "lullaby",
+    "bedtime songs",
+    "kids songs",
+    "bubbly ducks",
+    "3d cartoon for kids"
+   ],
+   "publish_at": "2026-12-22T16:30+01:00"
   }
  ]
 }
