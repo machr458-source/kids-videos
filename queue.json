@@ -1215,7 +1215,7 @@
    "slug": "bedtime-mix-1",
    "file": "parts/bedtime-mix-1.mp4",
    "thumb": "thumbs3d/bedtime-mix-1.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "30 Minutes Lullabies for Babies | Twinkle Twinkle & Hush Little Baby | Bubbly Ducks | Sleep Music",
    "description": "30 minutes of calm lullabies with Bubbly the duck under the night sky 🌙⭐🦆 Gentle singing and soft music box to help babies and toddlers (ages 1–3) relax and fall asleep. Twinkle Twinkle Little Star and Hush Little Baby, sung slowly again and again.\n\n0:00 Twinkle Twinkle Little Star\n1:43 Hush Little Baby\n3:33 Twinkle Twinkle Little Star\n5:16 Hush Little Baby\n7:06 Twinkle Twinkle Little Star\n8:49 Hush Little Baby\n10:39 Twinkle Twinkle Little Star\n12:22 Hush Little Baby\n14:12 Twinkle Twinkle Little Star\n15:55 Hush Little Baby\n17:45 Twinkle Twinkle Little Star\n19:28 Hush Little Baby\n21:18 Twinkle Twinkle Little Star\n23:01 Hush Little Baby\n24:51 Twinkle Twinkle Little Star\n26:34 Hush Little Baby\n28:24 Twinkle Twinkle Little Star\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1234,7 +1234,8 @@
    ],
    "playlist": "Songs & Rhymes",
    "qa": "concat of QA-passed Twinkle lullaby + Hush Little Baby (same voice); copy-concat decode check OK",
-   "publish_at": "2026-12-19T16:00+01:00"
+   "publish_at": "2026-12-19T16:00+01:00",
+   "youtube_id": "1UD7Oi2j6Pc"
   }
  ],
  "playlists": {
