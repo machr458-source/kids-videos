@@ -19,19 +19,19 @@ window.__tagsFocus = async () => { btn(/^(Zobrazit rozšířená nastavení|Zobr
 window.__open = async path => {
   for (let k = 0; k < 3; k++) { const z = [...document.querySelectorAll('ytcp-button, button')].filter(b => b.offsetParent && /^Zavřít$/.test((b.innerText || '').trim())); if (!z.length) break; z.forEach(b => b.click()); await sleep(900); }
   const p = await __prep(path); let mi = null;
-  for (let k = 0; k < 4 && !mi; k++) { [...document.querySelectorAll('button')].find(b => b.offsetParent && /Vytvořit/.test(b.getAttribute('aria-label') || b.innerText || ''))?.click(); await sleep(1000);
+  for (let k = 0; k < 5 && !mi; k++) { [...document.querySelectorAll('ytcp-button, button')].find(b => b.offsetParent && (/^Vytvořit$/.test((b.innerText || '').trim()) || /^Vytvořit$/.test(b.getAttribute('aria-label') || '')))?.click(); await sleep(1500);
     mi = [...document.querySelectorAll('tp-yt-paper-item')].find(e => e.offsetParent && /Nahrávání videí/.test(e.innerText)); }
   mi.click(); await sleep(1500); btn(/^Vyberte soubory$/).click();
   for (let i = 0; i < 40; i++) { await sleep(500); if ([...document.querySelectorAll('#textbox')].some(e => (e.getAttribute('aria-label') || '').startsWith('Zadejte název') && e.offsetParent)) break; }
   await sleep(1000); return p; };
 // kind: "videos" or "shorts3d"
-window.__upload = async (slug, kind = "videos") => {
+window.__upload = async (slug, kind = "videos", pls = null) => {
   const q = await fetch(RAW + "queue.json?x=" + Date.now()).then(r => r.json()); const e = q[kind].find(v => v.slug === slug);
   const p = await __open(e.file); const a = __setBox('Zadejte název', e.title), d = __setBox('Přibližte', e.description);
   document.querySelector('tp-yt-paper-radio-button[name="VIDEO_MADE_FOR_KIDS_MFK"]')?.click();
-  const h = await __playlist(e.playlist ? [e.playlist] : []); await __tagsFocus();
+  const h = await __playlist(pls || (e.playlist ? [e.playlist] : [])); await __tagsFocus();
   if (e.thumb) { const b = await fetch(RAW + e.thumb + "?x=" + Date.now()).then(r => r.blob()); const inp = [...document.querySelectorAll('input#file-loader')].pop(); if (inp) { const dt = new DataTransfer(); dt.items.add(new File([b], 't.jpg', {type: 'image/jpeg'})); inp.files = dt.files; inp.dispatchEvent(new Event('change', {bubbles: true})); await sleep(2500); } }
-  await __tagsFocus(); return [p, a, d, h, e.tags.join(',') + ','];
+  const tf = await __tagsFocus(); return [tf, p, a, d, h, e.tags.join(',') + ','];
 };
 window.__dateFocus = () => { const i = [...document.querySelectorAll('input')].find(i => i.offsetParent && /^\d+\. \d+\. 20\d\d$/.test(i.value)); i.focus(); i.select(); return document.activeElement === i; };
 window.__pickTime = t => { const it = [...document.querySelectorAll('tp-yt-paper-item')].find(e => e.offsetParent && e.innerText.trim() === t); it?.scrollIntoView({block: 'center'}); it?.click(); return !!it; };
