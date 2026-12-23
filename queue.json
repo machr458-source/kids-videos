@@ -1689,7 +1689,7 @@
    "slug": "big-dinosaur",
    "file": "videos3d/big-dinosaur.mp4",
    "thumb": "thumbs3d/big-dinosaur.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "I Am a Big Dinosaur! 🦖 Dinosaur Dance Song for Kids | Bubbly Ducks | Nursery Rhymes & Kids Songs",
    "description": "Stomp, stomp, stomp! 🦖🦆 Bubbly the duck is a big dinosaur today! Stomp your feet, clap your hands and turn around with Bubbly and his green dinosaur friend. An easy dinosaur action song for babies and toddlers (ages 1–3).\n\nLyrics:\nI am a big dinosaur!\nI am a big dinosaur!\nStomp, stomp, stomp!\nStomp, stomp, stomp!\nI am a big dinosaur!\n\nI am a big dinosaur!\nI am a big dinosaur!\nClap, clap, clap!\nClap, clap, clap!\nI am a big dinosaur!\n\nI am a big dinosaur!\nI am a big dinosaur!\nTurn around, turn around!\nTurn around, turn around!\nI am a big dinosaur!\n\nI am a big dinosaur!\nI am a big dinosaur!\nStomp, stomp, stomp!\nStomp, stomp, stomp!\nI am a big dinosaur!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1708,7 +1708,33 @@
    ],
    "playlist": "Dance & Action Songs",
    "qa": "same voice; two Whisper models all lines ok; onset PASS; sheets viewed; qa_sync PASS",
-   "publish_at": "2027-01-07T16:00+01:00"
+   "publish_at": "2027-01-07T16:00+01:00",
+   "youtube_id": "kXyoMrpQfHw"
+  },
+  {
+   "slug": "jack-and-jill",
+   "file": "videos3d/jack-and-jill.mp4",
+   "thumb": "thumbs3d/jack-and-jill.jpg",
+   "status": "ready",
+   "title": "Jack and Jill Went Up the Hill | Bubbly Ducks | Nursery Rhymes & Kids Songs",
+   "description": "Jack and Jill went up the hill to get a pail of water! ⛰️🪣 Two little ducklings tumble down – do not cry, one big hug, and up they go again hand in hand! The classic nursery rhyme with a kind, happy ending for babies and toddlers (ages 1–3).\n\nLyrics:\nJack and Jill went up the hill\nTo get a pail of water!\nJack fell down and bumped his head,\nAnd Jill came tumbling after!\n\nDo not cry, do not cry,\nYou will feel much better!\nOne big hug, one big hug,\nNow we play together!\n\nJack and Jill went up the hill\nTo get a pail of water!\nHand in hand, hand in hand,\nNow we walk together!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+   "tags": [
+    "jack and jill",
+    "jack and jill went up the hill",
+    "jack and jill nursery rhyme",
+    "jack and jill song",
+    "up the hill",
+    "kindness song for kids",
+    "classic nursery rhymes",
+    "nursery rhymes",
+    "kids songs",
+    "toddler songs",
+    "baby songs",
+    "bubbly ducks"
+   ],
+   "playlist": "Songs & Rhymes",
+   "qa": "same voice; two Whisper models all lines ok; onset PASS; sheets viewed; qa_sync PASS",
+   "publish_at": "2027-01-08T16:00+01:00"
   }
  ],
  "playlists": {
