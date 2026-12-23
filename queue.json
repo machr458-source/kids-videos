@@ -1610,7 +1610,7 @@
    "slug": "look-outside",
    "file": "videos3d/look-outside.mp4",
    "thumb": "thumbs3d/look-outside.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Look Outside! Weather Song for Kids | Bubbly Ducks | Nursery Rhymes & Kids Songs",
    "description": "Look outside! ☀️🌧️❄️ Is it sunny, raining or snowing today? Say hello to the sun, splash in the puddles and jump in the snow with Bubbly the duck. An easy weather song for babies and toddlers (ages 1–3).\n\nLyrics:\nLook outside, look outside,\nIt is sunny today!\nHello, sun! Hello, sun!\nLet us go and play!\n\nLook outside, look outside,\nIt is raining today!\nSplash, splash, splash! Splash, splash, splash!\nLet us run and play!\n\nLook outside, look outside,\nIt is snowing today!\nHello, snow! Hello, snow!\nLet us jump and play!\n\nSun and rain, rain and snow,\nEvery day is fun!\nCome with me, come with me,\nFun for everyone!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1629,13 +1629,14 @@
    ],
    "playlist": "Learn & Play",
    "qa": "same voice; two Whisper models all lines ok; onset PASS; sheets viewed; qa_sync PASS",
-   "publish_at": "2027-01-04T16:00+01:00"
+   "publish_at": "2027-01-04T16:00+01:00",
+   "youtube_id": "zipU4plrBPE"
   },
   {
    "slug": "humpty-dumpty",
    "file": "videos3d/humpty-dumpty.mp4",
    "thumb": "thumbs3d/humpty-dumpty.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Humpty Dumpty | Bubbly Ducks | Nursery Rhymes & Kids Songs",
    "description": "Humpty Dumpty sat on a wall, Humpty Dumpty had a great fall! 🥚🧱 Do not cry, Humpty – Bubbly the duck is here with one big hug! The classic nursery rhyme with a kind, happy ending for babies and toddlers (ages 1–3).\n\nLyrics:\nHumpty Dumpty sat on a wall,\nHumpty Dumpty had a great fall!\nAll the king's horses and all the king's men\nCould not put Humpty together again.\n\nDo not cry, do not cry,\nBubbly is here to help!\nOne big hug, one big hug,\nNow you feel well!\n\nHumpty Dumpty sat on a wall,\nHumpty Dumpty did not fall!\nHappy and safe, happy and safe,\nHumpty is fine again!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1654,7 +1655,34 @@
    ],
    "playlist": "Songs & Rhymes",
    "qa": "same voice; two Whisper models all lines ok; onset PASS; sheets viewed; qa_sync PASS",
-   "publish_at": "2027-01-05T16:00+01:00"
+   "publish_at": "2027-01-05T16:00+01:00",
+   "youtube_id": "n8Gw-YCIm0s"
+  },
+  {
+   "slug": "jan-mix",
+   "file": "parts/jan-mix.mp4",
+   "thumb": "thumbs3d/jan-mix.jpg",
+   "status": "ready",
+   "title": "30 Minutes Nursery Rhymes | Row Your Boat, London Bridge, Humpty Dumpty & more | Bubbly Ducks",
+   "description": "30 minutes of happy sing-along songs with Bubbly the duck! 🦆🎶 17 different songs, no repeats: Row Row Row Your Boat, London Bridge, Humpty Dumpty, The Muffin Man, Old MacDonald, Itsy Bitsy Spider and more – slow, clear and easy to sing for babies and toddlers (ages 1–3).\n\nSongs:\n0:00 Row, Row, Row Your Boat\n2:20 Let's All Move\n4:15 London Bridge\n5:32 Dance With Me\n7:17 Humpty Dumpty\n8:19 Rain, Rain, Go Away\n10:49 If You're Happy and You Know It\n12:16 The Muffin Man\n13:24 My Happy Day\n16:28 Old MacDonald Had a Farm\n17:45 Itsy Bitsy Spider\n20:15 Look Outside (Weather Song)\n21:41 Hey Diddle Diddle\n23:31 Put On Your Hat\n24:49 Baa, Baa, Black Sheep\n26:37 Mary Had a Little Lamb\n29:17 Are You Sleeping?\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+   "tags": [
+    "nursery rhymes",
+    "30 minutes nursery rhymes",
+    "kids songs",
+    "nursery rhymes compilation",
+    "row row row your boat",
+    "london bridge",
+    "humpty dumpty",
+    "the muffin man",
+    "old macdonald",
+    "itsy bitsy spider",
+    "toddler songs",
+    "baby songs",
+    "bubbly ducks"
+   ],
+   "playlist": "Songs & Rhymes",
+   "qa": "copy-concat of 17 QA-passed songs, 48k, joins viewed, -13.5 LUFS",
+   "publish_at": "2027-01-06T16:00+01:00"
   }
  ],
  "playlists": {
