@@ -1532,7 +1532,7 @@
    "slug": "put-on-your-hat",
    "file": "videos3d/put-on-your-hat.mp4",
    "thumb": "thumbs3d/put-on-your-hat.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "Put On Your Hat ❄️ Winter Clothes Song for Kids | Bubbly Ducks | Nursery Rhymes & Kids Songs",
    "description": "Brrr, it is cold today! ❄️🧣🦆 Help Bubbly the duck get dressed for the snow: put on your hat, your scarf and your boots, then go out to play and build a snowman! An easy winter getting-dressed action song for babies and toddlers (ages 1–3).\n\nLyrics:\nPut on your hat, put on your hat,\nIt is cold today!\nPut on your hat, put on your hat,\nThen go out and play!\n\nPut on your scarf, put on your scarf,\nIt is cold today!\nPut on your scarf, put on your scarf,\nThen go out and play!\n\nPut on your boots, put on your boots,\nIt is cold today!\nPut on your boots, put on your boots,\nThen go out and play!\n\nHat and scarf, hat and scarf,\nBoots upon my feet!\nNow I am warm, now I am warm,\nDancing down the street!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1551,13 +1551,14 @@
    ],
    "playlist": "Dance & Action Songs",
    "qa": "same voice; two Whisper models all lines ok; onset PASS; sheets viewed; qa_sync PASS",
-   "publish_at": "2027-01-01T16:00+01:00"
+   "publish_at": "2027-01-01T16:00+01:00",
+   "youtube_id": "DyXq9zCdmXA"
   },
   {
    "slug": "london-bridge",
    "file": "videos3d/london-bridge.mp4",
    "thumb": "thumbs3d/london-bridge.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "London Bridge Is Falling Down | Bubbly Ducks | Nursery Rhymes & Kids Songs",
    "description": "Oh no, London Bridge is falling down! 🌉🦆 Build it up again with Bubbly the duck: big red blocks, big blue blocks – now the bridge is big and strong! The classic nursery rhyme with colors for babies and toddlers (ages 1–3).\n\nLyrics:\nLondon Bridge is falling down,\nFalling down, falling down,\nLondon Bridge is falling down,\nMy fair lady!\n\nBuild it up with big red blocks,\nBig red blocks, big red blocks,\nBuild it up with big red blocks,\nMy fair lady!\n\nBuild it up with big blue blocks,\nBig blue blocks, big blue blocks,\nBuild it up with big blue blocks,\nMy fair lady!\n\nLondon Bridge is big and strong,\nBig and strong, big and strong,\nLondon Bridge is big and strong,\nMy fair lady!\n\nLondon Bridge is falling down,\nFalling down, falling down,\nLondon Bridge is falling down,\nMy fair lady!\n\nBuild it up with big red blocks,\nBig red blocks, big red blocks,\nBuild it up with big red blocks,\nMy fair lady!\n\nBuild it up with big blue blocks,\nBig blue blocks, big blue blocks,\nBuild it up with big blue blocks,\nMy fair lady!\n\nLondon Bridge is big and strong,\nBig and strong, big and strong,\nLondon Bridge is big and strong,\nMy fair lady!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1576,13 +1577,14 @@
    ],
    "playlist": "Songs & Rhymes",
    "qa": "same voice; two Whisper models all lines ok; onset PASS; sheets viewed; qa_sync PASS",
-   "publish_at": "2027-01-02T16:00+01:00"
+   "publish_at": "2027-01-02T16:00+01:00",
+   "youtube_id": "96FF-nFMBHg"
   },
   {
    "slug": "the-muffin-man",
    "file": "videos3d/the-muffin-man.mp4",
    "thumb": "thumbs3d/the-muffin-man.jpg",
-   "status": "ready",
+   "status": "scheduled",
    "title": "The Muffin Man | Bubbly Ducks | Nursery Rhymes & Kids Songs",
    "description": "Do you know the muffin man? 🧁🦆 Bubbly the duck puts on his chef hat and dances around a giant blueberry muffin! The classic Drury Lane nursery rhyme, slow and clear, for babies and toddlers (ages 1–3).\n\nLyrics:\nDo you know the muffin man,\nThe muffin man, the muffin man?\nDo you know the muffin man,\nWho lives on Drury Lane?\n\nYes, I know the muffin man,\nThe muffin man, the muffin man!\nYes, I know the muffin man,\nWho lives on Drury Lane!\n\nNow we all know the muffin man,\nThe muffin man, the muffin man!\nNow we all know the muffin man,\nWho lives on Drury Lane!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
    "tags": [
@@ -1601,7 +1603,58 @@
    ],
    "playlist": "Songs & Rhymes",
    "qa": "same voice; two Whisper models all lines ok; onset PASS; sheets viewed; qa_sync PASS",
-   "publish_at": "2027-01-03T16:00+01:00"
+   "publish_at": "2027-01-03T16:00+01:00",
+   "youtube_id": "v_A7ZFFKAfM"
+  },
+  {
+   "slug": "look-outside",
+   "file": "videos3d/look-outside.mp4",
+   "thumb": "thumbs3d/look-outside.jpg",
+   "status": "ready",
+   "title": "Look Outside! Weather Song for Kids | Bubbly Ducks | Nursery Rhymes & Kids Songs",
+   "description": "Look outside! ☀️🌧️❄️ Is it sunny, raining or snowing today? Say hello to the sun, splash in the puddles and jump in the snow with Bubbly the duck. An easy weather song for babies and toddlers (ages 1–3).\n\nLyrics:\nLook outside, look outside,\nIt is sunny today!\nHello, sun! Hello, sun!\nLet us go and play!\n\nLook outside, look outside,\nIt is raining today!\nSplash, splash, splash! Splash, splash, splash!\nLet us run and play!\n\nLook outside, look outside,\nIt is snowing today!\nHello, snow! Hello, snow!\nLet us jump and play!\n\nSun and rain, rain and snow,\nEvery day is fun!\nCome with me, come with me,\nFun for everyone!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+   "tags": [
+    "weather song",
+    "weather song for kids",
+    "how is the weather",
+    "sunny rainy snowy",
+    "rain song",
+    "learn weather",
+    "circle time songs",
+    "nursery rhymes",
+    "kids songs",
+    "toddler songs",
+    "baby songs",
+    "bubbly ducks"
+   ],
+   "playlist": "Learn & Play",
+   "qa": "same voice; two Whisper models all lines ok; onset PASS; sheets viewed; qa_sync PASS",
+   "publish_at": "2027-01-04T16:00+01:00"
+  },
+  {
+   "slug": "humpty-dumpty",
+   "file": "videos3d/humpty-dumpty.mp4",
+   "thumb": "thumbs3d/humpty-dumpty.jpg",
+   "status": "ready",
+   "title": "Humpty Dumpty | Bubbly Ducks | Nursery Rhymes & Kids Songs",
+   "description": "Humpty Dumpty sat on a wall, Humpty Dumpty had a great fall! 🥚🧱 Do not cry, Humpty – Bubbly the duck is here with one big hug! The classic nursery rhyme with a kind, happy ending for babies and toddlers (ages 1–3).\n\nLyrics:\nHumpty Dumpty sat on a wall,\nHumpty Dumpty had a great fall!\nAll the king's horses and all the king's men\nCould not put Humpty together again.\n\nDo not cry, do not cry,\nBubbly is here to help!\nOne big hug, one big hug,\nNow you feel well!\n\nHumpty Dumpty sat on a wall,\nHumpty Dumpty did not fall!\nHappy and safe, happy and safe,\nHumpty is fine again!\n\nBubbly Ducks: simple, catchy songs for babies and toddlers. New songs every day!",
+   "tags": [
+    "humpty dumpty",
+    "humpty dumpty sat on a wall",
+    "humpty dumpty nursery rhyme",
+    "humpty dumpty song",
+    "egg song",
+    "kindness song for kids",
+    "classic nursery rhymes",
+    "nursery rhymes",
+    "kids songs",
+    "toddler songs",
+    "baby songs",
+    "bubbly ducks"
+   ],
+   "playlist": "Songs & Rhymes",
+   "qa": "same voice; two Whisper models all lines ok; onset PASS; sheets viewed; qa_sync PASS",
+   "publish_at": "2027-01-05T16:00+01:00"
   }
  ],
  "playlists": {
